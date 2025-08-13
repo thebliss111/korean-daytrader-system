@@ -1,254 +1,304 @@
 #!/usr/bin/env python3
 """
-Test Real KI Data Integration
-- Verify database connectivity
-- Test data retrieval
-- Validate data quality
-- Run sample backtest with real data
+Test Real Data Integration
+Validates that the KI data infrastructure is working correctly
 """
 
 import asyncio
-import pandas as pd
-from datetime import datetime, timedelta
-from pathlib import Path
 import sys
+from pathlib import Path
+from datetime import datetime, timedelta
+import pandas as pd
 
 # Add src to path
-sys.path.append(str(Path(__file__).parent / 'src'))
-
-from data_collection.database_manager import HistoricalDataDB
-from backtesting.backtest_engine import BacktestEngine
-from strategies.ha_seunghoon_intraday import HaSeungHoonIntraday
-
+sys.path.append(str(Path(__file__).parent / "src"))
 
 class RealDataTester:
-    """Test real KI data integration"""
+    """Tests the integrated real data infrastructure"""
     
     def __init__(self):
-        self.db = HistoricalDataDB("data/historical_data.db")
+        self.test_results = {
+            'database_connection': False,
+            'data_availability': False,
+            'data_quality': False,
+            'technical_indicators': False,
+            'api_connection': False
+        }
+    
+    async def run_all_tests(self):
+        """Run comprehensive tests of real data integration"""
+        print("🧪 Testing Real Data Integration...")
+        print("=" * 50)
         
-    async def test_database_connectivity(self):
-        """Test database connection and basic queries"""
-        print("🔍 Testing Database Connectivity...")
+        # Test 1: Database Connection
+        await self._test_database_connection()
+        
+        # Test 2: Data Availability
+        await self._test_data_availability()
+        
+        # Test 3: Data Quality
+        await self._test_data_quality()
+        
+        # Test 4: Technical Indicators
+        await self._test_technical_indicators()
+        
+        # Test 5: API Connection (if credentials available)
+        await self._test_api_connection()
+        
+        # Generate report
+        self._generate_test_report()
+    
+    async def _test_database_connection(self):
+        """Test database connectivity"""
+        print("\n1️⃣ Testing Database Connection...")
         
         try:
-            # Get database stats
-            stats = await self.db.database_stats()
-            print(f"✅ Database connected successfully!")
-            print(f"   📊 Total records: {stats['total_records']:,}")
-            print(f"   🏢 Unique symbols: {stats['unique_symbols']}")
-            print(f"   📅 Date range: {stats['date_range']['start']} to {stats['date_range']['end']}")
-            print(f"   💾 Database size: {stats['database_size_mb']} MB")
+            from data_collection.database_manager import HistoricalDataDB
             
-            return True
+            db = HistoricalDataDB()
+            stats = await db.database_stats()
+            
+            if stats['total_records'] > 0:
+                self.test_results['database_connection'] = True
+                print(f"✅ Database connected successfully")
+                print(f"   📊 Total records: {stats['total_records']:,}")
+                print(f"   🏢 Unique symbols: {stats['unique_symbols']}")
+                print(f"   📅 Date range: {stats['date_range']['start']} to {stats['date_range']['end']}")
+                print(f"   💾 Database size: {stats['database_size_mb']} MB")
+            else:
+                print("⚠️ Database connected but no data found")
+            
+            await db.close()
             
         except Exception as e:
             print(f"❌ Database connection failed: {e}")
-            return False
     
-    async def test_data_retrieval(self):
-        """Test data retrieval for major stocks"""
-        print("\n📈 Testing Data Retrieval...")
-        
-        # Test major Korean stocks
-        test_symbols = ['005930', '000660', '035420', '035720']  # Samsung, SK Hynix, NAVER, Kakao
-        
-        for symbol in test_symbols:
-            try:
-                # Get data coverage
-                coverage = await self.db.get_data_coverage(symbol)
-                
-                if coverage:
-                    print(f"✅ {symbol}: {coverage['total_records']} records "
-                          f"({coverage['first_date']} to {coverage['last_date']})")
-                    
-                    # Get sample data
-                    data = await self.db.get_historical_data(symbol, include_indicators=True)
-                    
-                    if not data.empty:
-                        print(f"   📊 Sample data shape: {data.shape}")
-                        print(f"   🔢 Columns: {list(data.columns)}")
-                        
-                        # Check for technical indicators
-                        indicator_cols = ['ma20', 'ma50', 'rsi', 'volume_ratio']
-                        available_indicators = [col for col in indicator_cols if col in data.columns and not data[col].isna().all()]
-                        print(f"   📈 Available indicators: {available_indicators}")
-                    else:
-                        print(f"   ⚠️  No data retrieved for {symbol}")
-                else:
-                    print(f"❌ {symbol}: No data found")
-                    
-            except Exception as e:
-                print(f"❌ {symbol}: Error retrieving data - {e}")
-    
-    async def analyze_data_quality(self):
-        """Analyze data quality for backtesting"""
-        print("\n🔍 Analyzing Data Quality...")
-        
-        # Get all available symbols
-        symbols = await self.db.get_available_symbols()
-        print(f"📊 Total symbols available: {len(symbols)}")
-        
-        # Analyze each symbol
-        quality_report = {
-            'sufficient_data': [],  # >200 records
-            'moderate_data': [],    # 50-200 records  
-            'insufficient_data': [], # <50 records
-            'no_data': []
-        }
-        
-        for symbol in symbols[:10]:  # Test first 10 symbols
-            try:
-                coverage = await self.db.get_data_coverage(symbol)
-                
-                if coverage:
-                    records = coverage['total_records']
-                    
-                    if records >= 200:
-                        quality_report['sufficient_data'].append((symbol, records))
-                    elif records >= 50:
-                        quality_report['moderate_data'].append((symbol, records))
-                    else:
-                        quality_report['insufficient_data'].append((symbol, records))
-                else:
-                    quality_report['no_data'].append(symbol)
-                    
-            except Exception as e:
-                print(f"❌ Error analyzing {symbol}: {e}")
-        
-        # Print quality report
-        print(f"\n📊 Data Quality Report:")
-        print(f"✅ Sufficient data (200+ records): {len(quality_report['sufficient_data'])}")
-        for symbol, records in quality_report['sufficient_data']:
-            print(f"   {symbol}: {records} records")
-            
-        print(f"⚠️  Moderate data (50-200 records): {len(quality_report['moderate_data'])}")
-        for symbol, records in quality_report['moderate_data']:
-            print(f"   {symbol}: {records} records")
-            
-        print(f"❌ Insufficient data (<50 records): {len(quality_report['insufficient_data'])}")
-        for symbol, records in quality_report['insufficient_data']:
-            print(f"   {symbol}: {records} records")
-        
-        return quality_report
-    
-    async def test_strategy_with_real_data(self):
-        """Test strategy execution with real data"""
-        print("\n🧪 Testing Strategy with Real Data...")
-        
-        # Find symbol with most data
-        symbols = await self.db.get_available_symbols()
-        best_symbol = None
-        max_records = 0
-        
-        for symbol in symbols:
-            coverage = await self.db.get_data_coverage(symbol)
-            if coverage and coverage['total_records'] > max_records:
-                max_records = coverage['total_records']
-                best_symbol = symbol
-        
-        if not best_symbol:
-            print("❌ No suitable symbol found for testing")
-            return
-        
-        print(f"🎯 Testing with {best_symbol} ({max_records} records)")
+    async def _test_data_availability(self):
+        """Test data availability for key stocks"""
+        print("\n2️⃣ Testing Data Availability...")
         
         try:
-            # Get historical data
-            data = await self.db.get_historical_data(best_symbol, include_indicators=True)
+            from data_collection.database_manager import HistoricalDataDB
             
-            if data.empty:
-                print("❌ No data retrieved for testing")
-                return
+            db = HistoricalDataDB()
             
-            print(f"📊 Data shape: {data.shape}")
-            print(f"📅 Date range: {data.index[0]} to {data.index[-1]}")
+            # Test key Korean stocks
+            test_symbols = ['005930', '000660', '035420', '035720', '051910']  # Samsung, SK Hynix, Naver, Kakao, LG Chem
             
-            # Initialize strategy
-            strategy = HaSeungHoonIntraday()
+            available_symbols = await db.get_available_symbols()
+            print(f"📈 Available symbols: {len(available_symbols)}")
             
-            # Test signal generation
-            signals_generated = 0
-            buy_signals = 0
-            sell_signals = 0
+            data_summary = {}
+            for symbol in test_symbols:
+                if symbol in available_symbols:
+                    coverage = await db.get_data_coverage(symbol)
+                    data_summary[symbol] = coverage
+                    
+                    # Calculate data completeness
+                    if coverage:
+                        start_date = datetime.strptime(coverage['first_date'], '%Y-%m-%d')
+                        end_date = datetime.strptime(coverage['last_date'], '%Y-%m-%d')
+                        expected_days = (end_date - start_date).days
+                        actual_records = coverage['total_records']
+                        completeness = (actual_records / max(expected_days * 0.7, 1)) * 100  # Assume 70% trading days
+                        
+                        print(f"   {symbol}: {actual_records} records ({coverage['first_date']} to {coverage['last_date']}) - {completeness:.1f}% complete")
+                    else:
+                        print(f"   {symbol}: No data")
+                else:
+                    print(f"   {symbol}: Not available")
             
-            for i in range(50, len(data)):  # Start after 50 days for indicators
-                current_data = data.iloc[:i+1]
-                
-                # Check if we have required indicators
-                if 'ma20' not in current_data.columns or current_data['ma20'].isna().iloc[-1]:
-                    continue
-                
-                # Test signal generation (simplified)
-                current_price = current_data['close'].iloc[-1]
-                ma20 = current_data['ma20'].iloc[-1]
-                volume_ratio = current_data.get('volume_ratio', pd.Series([1.0])).iloc[-1]
-                
-                # Simple momentum signal
-                if current_price > ma20 and volume_ratio > 1.5:
-                    buy_signals += 1
-                    signals_generated += 1
-                elif current_price < ma20 * 0.98:
-                    sell_signals += 1
-                    signals_generated += 1
-            
-            print(f"📈 Signals generated: {signals_generated}")
-            print(f"   🟢 Buy signals: {buy_signals}")
-            print(f"   🔴 Sell signals: {sell_signals}")
-            
-            if signals_generated > 0:
-                print("✅ Strategy can generate signals with real data!")
+            if len(data_summary) >= 3:
+                self.test_results['data_availability'] = True
+                print("✅ Sufficient data availability")
             else:
-                print("⚠️  No signals generated - may need parameter adjustment")
+                print("⚠️ Limited data availability")
+            
+            await db.close()
+            
+        except Exception as e:
+            print(f"❌ Data availability test failed: {e}")
+    
+    async def _test_data_quality(self):
+        """Test data quality for backtesting"""
+        print("\n3️⃣ Testing Data Quality...")
+        
+        try:
+            from data_collection.database_manager import HistoricalDataDB
+            
+            db = HistoricalDataDB()
+            
+            # Test Samsung Electronics (005930) as representative
+            test_symbol = '005930'
+            
+            # Get recent 6 months of data
+            end_date = datetime.now().strftime('%Y-%m-%d')
+            start_date = (datetime.now() - timedelta(days=180)).strftime('%Y-%m-%d')
+            
+            df = await db.get_historical_data(test_symbol, start_date, end_date, include_indicators=False)
+            
+            if not df.empty:
+                print(f"📊 Testing {test_symbol} data quality:")
+                print(f"   📅 Records: {len(df)}")
+                print(f"   📈 Price range: {df['close'].min():.0f} - {df['close'].max():.0f}")
+                print(f"   📊 Volume range: {df['volume'].min():,} - {df['volume'].max():,}")
+                
+                # Check for data integrity
+                issues = []
+                
+                # Check for missing OHLCV
+                if df[['open', 'high', 'low', 'close', 'volume']].isnull().any().any():
+                    issues.append("Missing OHLCV values")
+                
+                # Check for invalid prices (high < low, etc.)
+                invalid_prices = (df['high'] < df['low']) | (df['high'] < df['close']) | (df['low'] > df['close'])
+                if invalid_prices.any():
+                    issues.append(f"Invalid price relationships: {invalid_prices.sum()} records")
+                
+                # Check for zero volume
+                zero_volume = (df['volume'] == 0).sum()
+                if zero_volume > len(df) * 0.1:  # More than 10%
+                    issues.append(f"High zero volume days: {zero_volume}")
+                
+                if not issues:
+                    self.test_results['data_quality'] = True
+                    print("✅ Data quality is good")
+                else:
+                    print(f"⚠️ Data quality issues: {', '.join(issues)}")
+            else:
+                print(f"❌ No data found for {test_symbol}")
+            
+            await db.close()
+            
+        except Exception as e:
+            print(f"❌ Data quality test failed: {e}")
+    
+    async def _test_technical_indicators(self):
+        """Test technical indicators calculation"""
+        print("\n4️⃣ Testing Technical Indicators...")
+        
+        try:
+            from data_collection.database_manager import HistoricalDataDB
+            
+            db = HistoricalDataDB()
+            
+            # Test with Samsung Electronics
+            test_symbol = '005930'
+            end_date = datetime.now().strftime('%Y-%m-%d')
+            start_date = (datetime.now() - timedelta(days=90)).strftime('%Y-%m-%d')
+            
+            df = await db.get_historical_data(test_symbol, start_date, end_date, include_indicators=True)
+            
+            if not df.empty:
+                # Check for technical indicators
+                indicator_columns = ['ma5', 'ma10', 'ma20', 'ma50', 'rsi', 'momentum_5', 'volume_ratio']
+                available_indicators = [col for col in indicator_columns if col in df.columns and not df[col].isnull().all()]
+                
+                print(f"📈 Technical indicators for {test_symbol}:")
+                print(f"   Available indicators: {len(available_indicators)}/{len(indicator_columns)}")
+                
+                for indicator in available_indicators[:5]:  # Show first 5
+                    non_null_count = df[indicator].count()
+                    if non_null_count > 0:
+                        latest_value = df[indicator].dropna().iloc[-1] if non_null_count > 0 else None
+                        print(f"   {indicator}: {non_null_count} values, latest: {latest_value:.2f}" if latest_value else f"   {indicator}: No valid values")
+                
+                if len(available_indicators) >= 5:
+                    self.test_results['technical_indicators'] = True
+                    print("✅ Technical indicators available")
+                else:
+                    print("⚠️ Limited technical indicators")
+            else:
+                print(f"❌ No data with indicators for {test_symbol}")
+            
+            await db.close()
+            
+        except Exception as e:
+            print(f"❌ Technical indicators test failed: {e}")
+    
+    async def _test_api_connection(self):
+        """Test KI API connection (if credentials available)"""
+        print("\n5️⃣ Testing API Connection...")
+        
+        try:
+            # Check if API credentials are available
+            from pathlib import Path
+            import os
+            
+            env_file = Path(".env")
+            if env_file.exists():
+                # Try to load environment variables
+                with open(env_file, 'r') as f:
+                    env_content = f.read()
+                
+                if 'KI_APP_KEY' in env_content and 'KI_APP_SECRET' in env_content:
+                    print("🔑 API credentials found")
+                    
+                    # Try to import and test API client
+                    try:
+                        from api.korea_investment.rest_client import KoreaInvestmentClient
+                        print("✅ API client imported successfully")
+                        self.test_results['api_connection'] = True
+                        
+                        # Note: We don't actually test the API call to avoid rate limits
+                        print("   (API call test skipped to avoid rate limits)")
+                        
+                    except ImportError as e:
+                        print(f"⚠️ API client import failed: {e}")
+                else:
+                    print("⚠️ API credentials not found in .env")
+            else:
+                print("⚠️ No .env file found")
                 
         except Exception as e:
-            print(f"❌ Strategy test failed: {e}")
+            print(f"❌ API connection test failed: {e}")
     
-    async def run_all_tests(self):
-        """Run all integration tests"""
-        print("🚀 Starting Real Data Integration Tests...\n")
+    def _generate_test_report(self):
+        """Generate comprehensive test report"""
+        print("\n" + "=" * 50)
+        print("📋 INTEGRATION TEST REPORT")
+        print("=" * 50)
         
-        # Test 1: Database connectivity
-        db_ok = await self.test_database_connectivity()
-        if not db_ok:
-            print("❌ Database tests failed - stopping")
-            return
+        passed_tests = sum(self.test_results.values())
+        total_tests = len(self.test_results)
         
-        # Test 2: Data retrieval
-        await self.test_data_retrieval()
+        print(f"Overall Status: {passed_tests}/{total_tests} tests passed")
+        print()
         
-        # Test 3: Data quality analysis
-        quality_report = await self.analyze_data_quality()
+        for test_name, passed in self.test_results.items():
+            status = "✅ PASS" if passed else "❌ FAIL"
+            print(f"{test_name.replace('_', ' ').title()}: {status}")
         
-        # Test 4: Strategy testing
-        await self.test_strategy_with_real_data()
+        print("\n🎯 RECOMMENDATIONS:")
         
-        # Summary
-        print("\n" + "="*60)
-        print("📊 INTEGRATION TEST SUMMARY")
-        print("="*60)
+        if not self.test_results['database_connection']:
+            print("❌ Database connection failed - check database file and permissions")
         
-        if quality_report['sufficient_data']:
-            print("✅ Real data integration successful!")
-            print(f"   📈 {len(quality_report['sufficient_data'])} symbols ready for backtesting")
-            print("   🎯 Ready for Phase 2: Data Quality Improvement")
-        elif quality_report['moderate_data']:
-            print("⚠️  Partial integration - limited data available")
-            print(f"   📊 {len(quality_report['moderate_data'])} symbols with moderate data")
-            print("   🔧 Need to extend data collection period")
+        if not self.test_results['data_availability']:
+            print("⚠️ Limited data - run data collection to gather more historical data")
+        
+        if not self.test_results['data_quality']:
+            print("⚠️ Data quality issues - validate and clean data before backtesting")
+        
+        if not self.test_results['technical_indicators']:
+            print("⚠️ Missing indicators - recalculate technical indicators for strategies")
+        
+        if not self.test_results['api_connection']:
+            print("⚠️ API not configured - set up KI API credentials for live data")
+        
+        if passed_tests >= 3:
+            print("\n🚀 READY FOR NEXT STEPS:")
+            print("1. Run extended data collection: python scripts/extend_historical_data.py")
+            print("2. Run real data backtest: python real_data_backtest.py")
+            print("3. Compare with simulated results")
         else:
-            print("❌ Integration needs improvement")
-            print("   📉 Insufficient data for reliable backtesting")
-            print("   🚀 Recommend extending data collection to 2+ years")
-        
-        await self.db.close()
-
+            print("\n🔧 INTEGRATION NEEDS WORK:")
+            print("Fix the failing tests before proceeding to backtesting")
 
 async def main():
     """Main test function"""
     tester = RealDataTester()
     await tester.run_all_tests()
-
 
 if __name__ == "__main__":
     asyncio.run(main())

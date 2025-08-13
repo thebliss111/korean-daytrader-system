@@ -141,18 +141,31 @@ class RealTimeSurgeDetector:
                         data = await response.json()
                         output = data.get('output', {})
                         
+                        # Safe conversion with fallback for after-hours data
+                        def safe_int(value, default=0):
+                            try:
+                                return int(float(value)) if value else default
+                            except (ValueError, TypeError):
+                                return default
+                        
+                        def safe_float(value, default=0.0):
+                            try:
+                                return float(value) if value else default
+                            except (ValueError, TypeError):
+                                return default
+                        
                         return {
                             "stock_code": stock_code,
-                            "current_price": int(output.get('stck_prpr', 0)),
-                            "change_rate": float(output.get('prdy_ctrt', 0)),
-                            "volume": int(output.get('acml_vol', 0)),
-                            "high": int(output.get('stck_hgpr', 0)),
-                            "low": int(output.get('stck_lwpr', 0)),
-                            "open": int(output.get('stck_oprc', 0)),
-                            "prev_close": int(output.get('stck_sdpr', 0)),
-                            "vwap": int(output.get('wghn_avrg_stck_prc', 0)),
-                            "market_cap": int(output.get('hts_avls', 0)) * 100000000,
-                            "volume_ratio": float(output.get('vol_tnrt', 0)),
+                            "current_price": safe_int(output.get('stck_prpr', 0)),
+                            "change_rate": safe_float(output.get('prdy_ctrt', 0)),
+                            "volume": safe_int(output.get('acml_vol', 0)),
+                            "high": safe_int(output.get('stck_hgpr', 0)),
+                            "low": safe_int(output.get('stck_lwpr', 0)),
+                            "open": safe_int(output.get('stck_oprc', 0)),
+                            "prev_close": safe_int(output.get('stck_sdpr', 0)),
+                            "vwap": safe_int(output.get('wghn_avrg_stck_prc', 0)),
+                            "market_cap": safe_int(output.get('hts_avls', 0)) * 100000000,
+                            "volume_ratio": safe_float(output.get('vol_tnrt', 0)),
                             "timestamp": datetime.now()
                         }
                     return None

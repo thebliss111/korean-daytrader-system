@@ -1,0 +1,5 @@
+2025-08-14 05:47:58,175 - INFO - 🔑 KI API authentication successful
+2025-08-14 05:47:58,249 - ERROR - Error getting data for 005930: invalid literal for int() with base 10: '0.00'
+2025-08-14 05:47:59,336 - ERROR - Error getting data for 000660: invalid literal for int() with base 10: '0.00'
+2025-08-14 05:48:00,463 - ERROR - Error getting data for 035420: invalid literal for int() with base 10: '0.00'
+2025-08-14 05:48:24,887 - ERROR - ❌ Authentication failed: 403
