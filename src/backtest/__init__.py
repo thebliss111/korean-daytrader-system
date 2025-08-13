@@ -1,0 +1,1 @@
+"""Backtesting System for Ha Seung-hoon Strategies"""

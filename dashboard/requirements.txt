@@ -1,0 +1,24 @@
+# Korean Day Trading Dashboard Requirements
+
+# Core dashboard framework
+streamlit>=1.28.0
+plotly>=5.15.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Data visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Real-time data (for future integration)
+websockets>=11.0.0
+aiohttp>=3.8.0
+requests>=2.31.0
+
+# Korean market data APIs (for future integration)
+# kis-api>=1.0.0  # Korea Investment & Securities API
+# krx-api>=1.0.0  # Korea Exchange API
+
+# Utilities
+python-dateutil>=2.8.0
+pytz>=2023.3
