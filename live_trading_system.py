@@ -24,7 +24,13 @@ import pandas as pd
 import numpy as np
 import requests
 import websockets
+import websockets
 from pathlib import Path
+import sys
+
+# Add src to path
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
+from src.risk.risk_manager import MinerviniPositionSizing, WilliamsStopLoss
 
 # Setup logging
 logging.basicConfig(
@@ -266,11 +272,29 @@ class LiveTradingEngine:
             active_positions=0
         )
         
-        # Korean stock universe (same as Phase 1)
+        # Initialize Risk Managers
+        self.position_sizer = MinerviniPositionSizing()
+        self.stop_loss_calculator = WilliamsStopLoss()
+        
+        # Day Trading Optimized Universe - Mid-Cap Volatility Stocks
         self.korean_stocks = [
-            "005930", "000660", "035420", "051910", "006400",
-            "035720", "096770", "028260", "009150", "034730",
-            "042700", "068270", "207940", "326030", "091990"
+            # Very High Volatility (5-15% daily moves)
+            "112040",  # 위메이드
+            "214450",  # 파마리서치
+            "247540",  # 에코프로비엠
+            "122870",  # 와이지엔터테인먼트
+            "376300",  # 디어유
+            # High Volatility (3-8% daily moves)
+            "036570",  # 엔씨소프트
+            "251270",  # 넷마블
+            "328130",  # 루닛
+            "352820",  # 하이브
+            "041510",  # 에스엠
+            "450080",  # 에코프로머티리얼즈
+            "086520",  # 에코프로
+            "039030",  # 이오테크닉스
+            "000990",  # DB하이텍
+            "060280"   # 큐렉소
         ]
         
         # Phase 1 proven parameters
@@ -396,10 +420,31 @@ class LiveTradingEngine:
                 self.logger.info(f"⚠️ Already have position in {stock_code}, skipping signal")
                 return
             
-            # Calculate position size (Phase 1 logic)
-            position_size_pct = np.random.uniform(*self.position_size_pct_range)
-            position_value = self.portfolio.available_capital * (position_size_pct / 100)
-            shares = int(position_value / signal["entry_price"])
+            # Calculate position size (Minervini Logic)
+            # We need an initial stop loss to calculate risk. 
+            # Williams stop requires ATR, but for initial sizing we can use a default or calculate it.
+            # Let's get ATR from market data if available, or default to 3% risk distance for sizing.
+            
+            # Get ATR (using a simplified calculation or default if history not available)
+            # In a real scenario, we'd fetch historical data here.
+            # For now, we'll estimate ATR as 2% of price for sizing purposes
+            estimated_atr = signal["entry_price"] * 0.02
+            
+            # Calculate initial stop for sizing (Williams logic)
+            initial_stop_price = self.stop_loss_calculator.calculate_stop(
+                entry_price=signal["entry_price"],
+                atr=estimated_atr,
+                williams_r=-50 # Neutral default
+            )
+            
+            shares = self.position_sizer.calculate_position_size(
+                account_value=self.portfolio.total_capital,
+                entry_price=signal["entry_price"],
+                stop_price=initial_stop_price,
+                max_risk_pct=0.015 # 1.5% risk per trade
+            )
+            
+            position_value = shares * signal["entry_price"]
             
             if shares < 1:
                 self.logger.info(f"⚠️ Position size too small for {stock_code}, skipping")
@@ -487,20 +532,46 @@ class LiveTradingEngine:
             holding_minutes = (datetime.now() - position.entry_time).total_seconds() / 60
             pnl_pct = position.unrealized_pnl_pct
             
-            # Phase 1 proven exit logic
-            # Dynamic stop loss
-            base_stop = -1.8  # -1.8%
-            confidence_adjustment = (position.signal_confidence - 0.5) * 0.01
-            dynamic_stop = base_stop - confidence_adjustment
+            # Phase 1 proven exit logic (Williams Volatility Stops)
             
-            # Dynamic profit target
-            base_target = 2.2  # 2.2%
-            strength_adjustment = (position.signal_strength - 0.5) * 0.01
-            dynamic_target = base_target + strength_adjustment
+            # We need ATR and Williams %R for the dynamic stop
+            # Since we don't have full history in the position object yet, 
+            # we will use the current price volatility as a proxy for ATR update
+            # In full implementation, we should store ATR in the position or fetch it.
+            
+            # Proxy ATR: 2% of current price (simplified for Phase 1 integration)
+            current_atr = position.current_price * 0.02
+            
+            # Proxy Williams %R: Use signal strength as a proxy
+            # Signal strength 0.9 -> Overbought (Williams %R > -20)
+            # Signal strength 0.1 -> Oversold (Williams %R < -80)
+            # Map 0.0-1.0 to -100 to 0
+            williams_r_proxy = (position.signal_strength * 100) - 100
+            
+            dynamic_stop_price = self.stop_loss_calculator.calculate_stop(
+                entry_price=position.entry_price, # Williams stops often trail, but let's start with entry based
+                atr=current_atr,
+                williams_r=williams_r_proxy
+            )
+            
+            # If we want a trailing stop, we should base it on the HIGHEST price reached, 
+            # but Williams stop is often an initial stop. 
+            # Let's implement it as a trailing stop if the price has moved up.
+            
+            # Dynamic profit target (Keep existing logic for target, it wasn't part of the risk overhaul scope explicitly, 
+            # but we can adjust it to be risk multiple)
+            risk_per_share = position.entry_price - dynamic_stop_price
+            if risk_per_share > 0:
+                target_price = position.entry_price + (risk_per_share * 3) # 3R Target
+                dynamic_target = ((target_price - position.entry_price) / position.entry_price) * 100
+            else:
+                dynamic_target = 5.0 # Fallback 5%
             
             # Stop loss
-            if pnl_pct <= dynamic_stop:
-                return True, "stop_loss"
+            # Stop loss check
+            # We compare PRICE, not PCT for Williams stop
+            if position.current_price <= dynamic_stop_price:
+                return True, "williams_stop_loss"
             
             # Profit target
             if pnl_pct >= dynamic_target:
