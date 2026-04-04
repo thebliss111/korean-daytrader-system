@@ -30,11 +30,14 @@ class OrderSide(Enum):
 
 class KoreaInvestmentClient:
     """Korea Investment Securities REST API Client"""
-    
-    def __init__(self, app_key: str, app_secret: str, account_no: str, is_paper: bool = True):
-        self.app_key = app_key
-        self.app_secret = app_secret
-        self.account_no = account_no
+
+    def __init__(self, app_key: Optional[str] = None, app_secret: Optional[str] = None,
+                 account_no: Optional[str] = None, is_paper: bool = True):
+        # Auto-load from environment / settings if not provided
+        import os
+        self.app_key = app_key or os.environ.get("KI_APP_KEY", "")
+        self.app_secret = app_secret or os.environ.get("KI_APP_SECRET", "")
+        self.account_no = account_no or os.environ.get("KI_ACCOUNT_NO", "")
         self.is_paper = is_paper
         self.logger = setup_logger("KoreaInvestmentClient")
         

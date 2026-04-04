@@ -15,8 +15,17 @@ from collections import deque
 
 from ..config.daytrading_settings import daytrading_settings
 from ..strategies.ha_seunghoon_intraday import IntradaySignal
-from ..api.ki_client import KoreaInvestmentClient, OrderType, OrderSide, OrderResult
+from ..api.korea_investment.rest_client import KoreaInvestmentClient, OrderType, OrderSide
 from ..risk.intraday_risk import IntradayRiskManager
+
+
+@dataclass
+class OrderResult:
+    """Result of a broker order submission"""
+    order_id: str
+    status: str
+    timestamp: datetime
+    message: str = ""
 
 class ExecutionSpeed(Enum):
     URGENT = "urgent"      # <100ms - Market orders, stop losses
@@ -116,7 +125,12 @@ class HighSpeedExecutionEngine:
         self.logger = logging.getLogger("daytrading.execution")
         
         # API Integration
-        self.ki_client = KoreaInvestmentClient()
+        self.ki_client = KoreaInvestmentClient(
+            app_key=self.settings.KI_APP_KEY,
+            app_secret=self.settings.KI_APP_SECRET,
+            account_no=self.settings.KI_ACCOUNT_NO,
+            is_paper=(self.settings.KI_ACCOUNT_TYPE == "02")
+        )
         self.risk_manager = IntradayRiskManager()
         
         # Order management
@@ -251,20 +265,36 @@ class HighSpeedExecutionEngine:
             self.logger.warning(f"Invalid signal - rejecting: {signal.stock_code}")
             return False
         
+        # Max positions check — prevent queue overflow before broker submission
+        active_buy_orders = sum(
+            1 for o in self.active_orders.values() if o.side == "buy"
+        )
+        active_positions = self.risk_manager.current_metrics.active_positions
+        if active_positions + active_buy_orders >= self.settings.MAX_POSITIONS:
+            self.logger.warning(
+                f"Max positions reached ({active_positions} active + {active_buy_orders} pending "
+                f">= {self.settings.MAX_POSITIONS}) - rejecting order"
+            )
+            return False
+
         # Market hours check
         if not self._is_trading_hours():
             self.logger.warning("Outside trading hours - rejecting order")
             return False
-        
+
         return True
     
     def _create_day_trading_order(self, signal: IntradaySignal) -> DayTradingOrder:
         """Create optimized day trading order from signal"""
         order_id = f"DT_{datetime.now().strftime('%H%M%S')}_{uuid.uuid4().hex[:8]}"
         
-        # Calculate quantity based on position size
-        # This would integrate with portfolio manager for actual calculation
-        quantity = 100  # Placeholder - would be calculated based on available capital
+        # Initial quantity estimate from signal; _submit_to_broker() recalculates
+        # using actual account balance via _calculate_order_quantity()
+        if signal.entry_price and signal.entry_price > 0:
+            estimated_value = 10_000_000 * (self.settings.POSITION_SIZE_PCT / 100)
+            quantity = max(1, int(estimated_value / signal.entry_price))
+        else:
+            quantity = 1  # Minimum; will be recalculated in _submit_to_broker
         
         return DayTradingOrder(
             order_id=order_id,
@@ -451,22 +481,29 @@ class HighSpeedExecutionEngine:
             price = order.price if order_type == OrderType.LIMIT else None
             
             # Submit to Korea Investment API
-            result = await self.ki_client.place_order(
+            response = await self.ki_client.create_order(
                 symbol=order.stock_code,
                 side=side,
                 quantity=quantity,
-                price=price,
-                order_type=order_type
+                order_type=order_type,
+                price=price
             )
-            
+
+            result = OrderResult(
+                order_id=response.get("order_id", ""),
+                status=response.get("status", ""),
+                timestamp=response.get("timestamp", datetime.now()),
+                message=response.get("message", "")
+            ) if response else None
+
             if result and result.status == "SUBMITTED":
                 # Store order result
                 self.order_results[order.order_id] = result
-                
+
                 # Update order with broker order ID
                 order.broker_order_id = result.order_id
                 order.submitted_time = result.timestamp
-                
+
                 self.logger.info(f"Order submitted to KI API: {order.order_id} -> {result.order_id}")
                 
                 # If market order, assume immediate fill
@@ -500,10 +537,18 @@ class HighSpeedExecutionEngine:
             if order.price and order.price > 0:
                 quantity = int(position_value / order.price)
             else:
-                # For market orders, use a conservative estimate
-                # This would need real-time price data
-                estimated_price = 50000  # Placeholder - get from real-time feed
-                quantity = int(position_value / estimated_price)
+                # For market orders, get real-time price from KI API
+                try:
+                    price_data = await self.ki_client.get_current_price(order.stock_code)
+                    current_price = price_data.get("price", 0)
+                except Exception as e:
+                    self.logger.warning(f"Failed to get price for {order.stock_code}: {e}")
+                    current_price = 0
+
+                if current_price <= 0:
+                    self.logger.warning(f"Cannot determine price for {order.stock_code}")
+                    return 0
+                quantity = int(position_value / current_price)
             
             # Minimum quantity check
             if quantity < 1:
@@ -702,9 +747,17 @@ class HighSpeedExecutionEngine:
                 self.logger.warning(f"Order {order_id} cannot be cancelled (status: {order.status.value})")
                 return False
             
-            # Cancel with broker (placeholder)
-            # success = await self._cancel_with_broker(order)
-            success = True  # Placeholder
+            # Cancel with broker via KI API
+            try:
+                cancel_result = await self.ki_client.cancel_order(
+                    order_id=order.broker_order_id or "",
+                    symbol=order.stock_code,
+                    quantity=order.quantity
+                )
+                success = cancel_result.get("status") == "CANCELLED"
+            except Exception as e:
+                self.logger.error(f"Broker cancel failed for {order_id}: {e}")
+                success = False
             
             if success:
                 order.status = OrderStatus.CANCELLED

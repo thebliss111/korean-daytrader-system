@@ -6,7 +6,7 @@ Professional implementation of volume-based signal generation
 import numpy as np
 import pandas as pd
 from datetime import datetime, timedelta
-from typing import Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Tuple
 from dataclasses import dataclass
 from enum import Enum
 import logging
@@ -225,17 +225,22 @@ class VolumeAnalyzer:
         else:
             return "after_hours"
     
-    def _classify_market_cap(self, stock_code: str, current_price: float) -> str:
-        """Classify stock by market cap (simplified)"""
-        # In production, this would use real market cap data
-        # For now, classify by stock code patterns (Korean market)
-        
-        large_cap_codes = ['005930', '000660', '035420', '051910', '068270']  # Samsung, SK Hynix, NAVER, etc.
-        mid_cap_codes = ['006400', '035720', '096770', '207940']  # Samsung SDI, Kakao, etc.
-        
-        if stock_code in large_cap_codes:
+    def _classify_market_cap(self, stock_code: str, current_price: float,
+                             market_cap: Optional[int] = None) -> str:
+        """Classify stock by market cap using real data or price-based heuristic"""
+        # Use actual market cap if available (from KI API or cached data)
+        if market_cap and market_cap > 0:
+            if market_cap >= 10_000_000_000_000:   # 10조+
+                return "large_cap"
+            elif market_cap >= 1_000_000_000_000:   # 1조+
+                return "mid_cap"
+            else:
+                return "small_cap"
+
+        # Fallback: price-based heuristic (less accurate but no hardcoded lists)
+        if current_price >= 200_000:      # 20만원+ → 대형주 경향
             return "large_cap"
-        elif stock_code in mid_cap_codes:
+        elif current_price >= 30_000:     # 3만~20만 → 중형주 경향
             return "mid_cap"
         else:
             return "small_cap"

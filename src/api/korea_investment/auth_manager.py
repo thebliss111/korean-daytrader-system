@@ -3,6 +3,7 @@ Korea Investment Securities Authentication Manager
 Real API implementation
 """
 
+import asyncio
 import aiohttp
 import json
 from datetime import datetime, timedelta

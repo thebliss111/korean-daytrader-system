@@ -371,8 +371,8 @@ class HaSeungHoonIntraday:
             
             # Calculate entry parameters
             entry_price = current_price
-            stop_loss = entry_price * (1 + self.settings.STOP_LOSS_PCT / 100)
-            profit_target = entry_price * (1 + self.settings.PROFIT_TARGET_PCT / 100)
+            stop_loss = entry_price * (1 - abs(self.settings.STOP_LOSS_PCT) / 100)
+            profit_target = entry_price * (1 + abs(self.settings.PROFIT_TARGET_PCT) / 100)
             
             # Position sizing based on regime
             base_size = self.settings.POSITION_SIZE_PCT
@@ -479,7 +479,7 @@ class HaSeungHoonIntraday:
             if price_change_1h > 2.0 and volume_surge_pct > 300:
                 # Momentum continuation signal
                 entry_price = current_price
-                stop_loss = entry_price * (1 + self.settings.STOP_LOSS_PCT / 100)
+                stop_loss = entry_price * (1 - abs(self.settings.STOP_LOSS_PCT) / 100)
                 profit_target = entry_price * (1 + 0.015)  # Smaller target for closing
                 
                 strength = min(1.0, price_change_1h / 5.0)

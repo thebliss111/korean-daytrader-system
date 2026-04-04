@@ -290,14 +290,23 @@ class KoreanDayTradingSystem:
                     positions_to_close.append((stock_code, "Time limit reached"))
                     continue
                 
-                # Get current price (placeholder - would get from market data)
-                current_price = position["entry_price"] * 1.01  # Placeholder
-                
+                # Get current price from KI API
+                try:
+                    price_data = await self.execution_engine.ki_client.get_current_price(stock_code)
+                    current_price = price_data.get("price", 0)
+                except Exception as e:
+                    self.logger.warning(f"Failed to get price for {stock_code}: {e}")
+                    current_price = 0
+
+                if current_price <= 0:
+                    self.logger.warning(f"Cannot get current price for {stock_code}, skipping checks")
+                    continue
+
                 # Check stop loss
                 if current_price <= position["stop_loss"]:
                     positions_to_close.append((stock_code, "Stop loss hit"))
                     continue
-                
+
                 # Check profit target
                 if current_price >= position["profit_target"]:
                     positions_to_close.append((stock_code, "Profit target reached"))
@@ -320,14 +329,27 @@ class KoreanDayTradingSystem:
             
             self.logger.info(f"🔄 Closing position: {stock_code} - Reason: {reason}")
             
-            # Create exit order (placeholder - would use actual execution)
-            # exit_order = await self.execution_engine.create_exit_order(position)
-            
-            # Calculate P&L (placeholder)
+            # Get real exit price from KI API
             entry_price = position["entry_price"]
-            current_price = entry_price * 1.01  # Placeholder
-            pnl_pct = ((current_price - entry_price) / entry_price) * 100
-            
+            try:
+                price_data = await self.execution_engine.ki_client.get_current_price(stock_code)
+                current_price = price_data.get("price", 0)
+            except Exception as e:
+                self.logger.warning(f"Failed to get exit price for {stock_code}: {e}, using entry price")
+                current_price = entry_price
+
+            if current_price <= 0:
+                current_price = entry_price
+
+            # P&L with trading fees and tax
+            # Broker commission: 0.015% each side, Securities transaction tax: 0.23% on sell
+            COMMISSION_RATE = 0.00015   # 0.015% per side
+            SELL_TAX_RATE = 0.0023      # 0.23% on sell
+            buy_cost = entry_price * COMMISSION_RATE
+            sell_cost = current_price * (COMMISSION_RATE + SELL_TAX_RATE)
+            net_pnl_per_share = (current_price - entry_price) - buy_cost - sell_cost
+            pnl_pct = (net_pnl_per_share / entry_price) * 100
+
             # Update performance tracking
             trade_result = {
                 "stock_code": stock_code,
@@ -336,6 +358,7 @@ class KoreanDayTradingSystem:
                 "entry_price": entry_price,
                 "exit_price": current_price,
                 "pnl_pct": pnl_pct,
+                "fees_pct": (buy_cost + sell_cost) / entry_price * 100,
                 "holding_minutes": (datetime.now() - position["entry_time"]).total_seconds() / 60,
                 "exit_reason": reason
             }
