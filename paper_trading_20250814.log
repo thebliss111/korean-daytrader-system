@@ -1,0 +1,111 @@
+2025-08-14 10:12:12,432 - INFO - 🚀 Paper Trading Engine Initialized
+2025-08-14 10:12:12,433 - INFO - 💰 Initial Capital: ₩10,000,000
+2025-08-14 10:12:12,433 - INFO - 📊 Max Position Size: 2.0% per trade
+2025-08-14 10:12:12,433 - INFO - 🛡️ Daily Loss Limit: 3.0%
+2025-08-14 10:12:12,433 - INFO - 🇰🇷 Starting Paper Trading Session
+2025-08-14 10:12:12,433 - INFO - ============================================================
+2025-08-14 10:15:12,448 - INFO - ✅ BUY: 2 shares of 삼성전자 @ ₩73,084 = ₩146,168
+2025-08-14 10:15:12,449 - INFO - 💰 Available Cash: ₩9,853,832
+2025-08-14 10:16:12,455 - INFO - 🎯 TRADING SIGNAL: SK하이닉스 - 📈 SURGE: 3.4x volume
+2025-08-14 10:16:12,456 - INFO - ✅ BUY: 2 shares of SK하이닉스 @ ₩89,341 = ₩178,682
+2025-08-14 10:16:12,456 - INFO - 💰 Available Cash: ₩9,675,150
+2025-08-14 10:25:12,520 - INFO - ✅ BUY: 1 shares of NAVER @ ₩199,580 = ₩199,580
+2025-08-14 10:25:12,521 - INFO - 💰 Available Cash: ₩9,475,570
+2025-08-14 10:31:12,561 - INFO - ✅ SELL: 2 shares of 삼성전자 @ ₩70,653
+2025-08-14 10:31:12,561 - INFO - 💔 P&L: ₩-4,862 (-3.33%)
+2025-08-14 10:31:12,561 - INFO - 💰 Available Cash: ₩9,616,876
+2025-08-14 10:31:12,562 - INFO - ✅ SELL: 1 shares of NAVER @ ₩202,110
+2025-08-14 10:31:12,562 - INFO - 💚 P&L: ₩2,530 (+1.27%)
+2025-08-14 10:31:12,562 - INFO - 💰 Available Cash: ₩9,818,986
+2025-08-14 10:33:12,570 - INFO - ✅ SELL: 2 shares of SK하이닉스 @ ₩89,470
+2025-08-14 10:33:12,570 - INFO - 💚 P&L: ₩258 (+0.14%)
+2025-08-14 10:33:12,570 - INFO - 💰 Available Cash: ₩9,997,926
+2025-08-14 13:16:59,928 - INFO - 🚀 Paper Trading Engine Initialized
+2025-08-14 13:16:59,928 - INFO - 💰 Initial Capital: ₩10,000,000
+2025-08-14 13:16:59,928 - INFO - 📊 Max Position Size: 2.0% per trade
+2025-08-14 13:16:59,928 - INFO - 🛡️ Daily Loss Limit: 3.0%
+2025-08-14 13:16:59,928 - INFO - 🇰🇷 Starting Paper Trading Session
+2025-08-14 13:16:59,928 - INFO - ============================================================
+2025-08-14 14:01:58,460 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-14 14:02:58,466 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-14 14:03:58,479 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-14 14:04:58,489 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-14 14:08:58,513 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-14 14:12:58,539 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-14 14:15:58,562 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-14 14:20:00,814 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-14 14:20:00,815 - INFO - 📊 Performance: +0.00% | Win Rate: 0.0% | Trades: 0
+2025-08-14 14:22:00,829 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-14 14:26:00,858 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-14 14:28:00,877 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-14 14:29:00,885 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-14 14:30:00,884 - INFO - 📊 Performance: +0.00% | Win Rate: 0.0% | Trades: 0
+2025-08-14 14:36:00,980 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-14 14:38:01,009 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-14 14:41:01,035 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-14 14:48:01,130 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-14 14:49:01,141 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-14 14:50:01,152 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-14 14:51:01,173 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-14 14:53:01,191 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-14 14:56:01,223 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-14 14:58:01,247 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-14 15:02:01,287 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-14 15:09:01,485 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-14 15:10:01,501 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-14 15:11:01,517 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-14 15:12:01,530 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-14 15:13:01,543 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-14 15:15:01,563 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-14 15:16:01,577 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-14 15:17:01,591 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-14 15:21:01,649 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-14 15:24:01,619 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-14 15:26:01,643 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-14 15:29:01,672 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-14 15:30:01,678 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-14 15:31:01,689 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 15:36:01,690 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 15:41:01,736 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 15:46:01,743 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 15:51:01,751 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 15:56:01,762 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 16:01:01,769 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 16:06:01,781 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 16:11:01,791 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 16:16:01,780 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 16:21:01,783 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 16:26:01,790 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 16:31:01,801 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 16:36:01,809 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 16:41:01,819 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 16:46:01,828 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 16:51:01,851 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 16:56:01,862 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 17:01:01,875 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 17:06:01,887 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 17:11:01,858 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 17:16:01,863 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 17:21:01,864 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 17:26:01,871 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 17:31:01,954 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 17:36:01,962 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 17:41:01,967 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 17:46:01,981 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 17:51:01,994 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 17:56:02,005 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 18:01:02,012 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 18:06:02,021 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 18:11:02,035 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 18:16:02,048 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 18:21:02,054 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 18:26:02,067 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 18:31:02,081 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 18:36:02,094 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 18:41:02,108 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 18:45:59,877 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 18:50:59,888 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 18:55:59,900 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 19:00:59,910 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 19:05:59,920 - INFO - 🌙 Market closed - paper trading paused
+2025-08-14 19:21:18,112 - INFO - 🌙 Market closed - paper trading paused

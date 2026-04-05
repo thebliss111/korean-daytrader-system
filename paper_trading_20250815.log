@@ -1,0 +1,1321 @@
+2025-08-15 13:00:35,913 - INFO - 🚀 Paper Trading Engine Initialized
+2025-08-15 13:00:35,913 - INFO - 💰 Initial Capital: ₩10,000,000
+2025-08-15 13:00:35,913 - INFO - 📊 Max Position Size: 2.0% per trade
+2025-08-15 13:00:35,913 - INFO - 🛡️ Daily Loss Limit: 3.0%
+2025-08-15 13:00:35,913 - INFO - 🇰🇷 Starting Paper Trading Session
+2025-08-15 13:00:35,913 - INFO - ============================================================
+2025-08-15 14:00:36,356 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-15 14:04:36,407 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-15 14:06:36,423 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-15 14:08:36,443 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-15 14:09:36,451 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-15 14:11:36,476 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-15 14:12:36,484 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-15 14:15:36,608 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-15 14:16:36,624 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-15 14:18:36,649 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-15 14:19:36,667 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-15 14:28:36,778 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-15 14:30:36,804 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-15 14:45:37,205 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-15 14:47:37,228 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-15 14:50:37,261 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-15 14:52:37,284 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-15 14:53:37,292 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-15 14:54:37,306 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-15 14:57:37,340 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-15 15:02:37,395 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-15 15:03:37,405 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-15 16:10:58,284 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 16:19:37,175 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 16:24:37,181 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 16:29:37,125 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 16:34:37,123 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 16:39:37,125 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 16:44:37,125 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 16:49:37,126 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 16:54:37,129 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 16:59:37,129 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 17:04:37,164 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 17:09:37,168 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 17:14:37,171 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 17:19:37,176 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 17:24:37,180 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 17:29:37,185 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 17:34:37,192 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 17:39:37,204 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 17:44:37,215 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 17:49:37,228 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 17:54:37,235 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 17:59:37,240 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 18:04:37,327 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 18:09:37,346 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 18:14:37,360 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 18:19:37,373 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 18:24:37,393 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 18:29:37,407 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 18:34:37,418 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 18:39:37,429 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 18:44:37,429 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 18:49:37,439 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 18:54:37,452 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 18:59:37,464 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 19:04:37,474 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 19:09:37,488 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 19:14:37,432 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 19:19:37,438 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 19:24:37,452 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 19:29:37,456 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 19:34:37,390 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 19:39:37,401 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 19:44:37,399 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 19:49:37,401 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 19:54:37,406 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 19:59:37,413 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 20:04:37,416 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 20:09:37,420 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 20:14:37,426 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 20:19:37,430 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 20:24:37,581 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 20:29:37,588 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 20:34:37,588 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 20:39:37,586 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 20:44:37,587 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 20:49:37,585 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 20:54:37,613 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 20:59:37,618 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 21:04:37,626 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 21:09:37,627 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 21:14:37,636 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 21:19:37,645 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 21:24:37,653 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 21:29:37,661 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 21:34:37,664 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 21:39:37,670 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 21:44:37,646 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 21:49:37,644 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 21:54:37,646 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 21:59:37,646 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 22:04:37,644 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 22:09:37,645 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 22:14:37,651 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 22:19:37,671 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 22:24:37,673 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 22:29:37,680 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 22:34:37,684 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 22:39:37,689 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 22:44:37,695 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 22:49:37,699 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 22:54:37,721 - INFO - 🌙 Market closed - paper trading paused
+2025-08-15 23:00:06,078 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 00:05:13,073 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 00:10:13,090 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 00:15:13,105 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 00:20:13,113 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 00:25:13,127 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 00:30:13,133 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 00:35:13,149 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 00:55:12,779 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 01:37:53,906 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 03:02:15,462 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 03:40:24,204 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 03:45:24,210 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 03:50:24,218 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 03:55:24,223 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 04:00:24,229 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 04:05:24,336 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 04:10:24,350 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 04:15:24,361 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 04:20:24,372 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 04:25:24,386 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 04:30:24,400 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 04:35:24,414 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 05:03:27,700 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 06:38:18,841 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 07:24:26,356 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 07:29:26,376 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 07:34:26,398 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 07:39:26,332 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 07:44:26,335 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 07:49:26,341 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 07:54:26,347 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 07:59:26,349 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 08:04:26,349 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 08:09:26,346 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 08:14:26,520 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 08:19:26,542 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 08:57:07,192 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 09:26:27,608 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-16 09:27:27,619 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-16 09:30:27,638 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-16 09:32:27,656 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-16 09:33:27,663 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-16 09:35:27,674 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-16 09:38:27,691 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-16 09:43:27,780 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-16 09:44:27,788 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-16 09:46:27,808 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-16 09:52:27,859 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-16 09:53:27,867 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-16 09:54:27,874 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-16 09:55:27,883 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-16 09:57:27,895 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-16 09:58:27,904 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-16 10:01:27,934 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-16 10:02:27,945 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-16 10:12:28,026 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-16 10:17:28,068 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-16 10:21:28,080 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-16 10:23:28,093 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-16 10:25:28,110 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-16 10:26:28,115 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-16 14:02:30,177 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-16 14:03:30,187 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-16 14:05:30,202 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-16 14:09:30,240 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-16 14:10:30,246 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-16 14:12:30,272 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-16 14:14:30,284 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-16 14:34:08,892 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-16 14:35:08,897 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-16 14:44:09,029 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-16 14:47:09,067 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-16 14:49:09,090 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-16 14:51:09,115 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-16 14:54:09,144 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-16 14:55:09,157 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-16 15:00:09,223 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-16 15:01:09,234 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-16 15:02:09,250 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-16 15:04:09,269 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-16 15:05:09,280 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-16 15:08:09,316 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-16 15:09:09,323 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-16 15:10:09,343 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-16 15:11:09,376 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-16 15:12:09,386 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-16 15:15:09,419 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-16 15:17:09,455 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-16 15:18:09,461 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-16 15:19:09,482 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-16 15:21:09,502 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-16 15:24:09,558 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-16 15:25:09,573 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-16 15:26:09,587 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-16 15:30:09,640 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-16 15:31:09,646 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 15:36:09,659 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 15:41:07,531 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 15:46:07,548 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 15:51:07,564 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 15:56:07,581 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 16:01:07,595 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 16:06:07,602 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 16:11:07,613 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 16:16:09,807 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 16:21:09,823 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 16:26:09,838 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 16:31:09,847 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 16:36:09,860 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 16:41:09,874 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 16:46:09,889 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 16:51:09,901 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 16:56:09,912 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 17:01:09,926 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 17:06:09,940 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 17:11:09,946 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 17:16:09,961 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 17:21:09,904 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 17:26:09,910 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 17:31:09,915 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 17:36:09,919 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 17:41:10,018 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 17:46:10,028 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 17:51:10,035 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 17:56:10,042 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 18:01:10,059 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 18:06:10,069 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 18:11:10,076 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 18:16:10,083 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 18:21:10,072 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 18:26:10,074 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 18:31:10,077 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 18:36:10,082 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 18:41:10,083 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 18:46:10,098 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 18:51:10,106 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 18:56:10,113 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 19:01:10,119 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 19:06:10,127 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 19:11:10,141 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 19:16:10,146 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 19:21:10,153 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 19:26:10,180 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 19:31:10,196 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 19:36:10,206 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 19:41:10,213 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 19:46:10,221 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 19:51:10,232 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 19:56:10,247 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 20:01:10,260 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 20:06:10,268 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 20:11:10,281 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 20:16:10,295 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 20:21:10,308 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 20:26:10,320 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 20:31:10,318 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 20:36:10,323 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 20:41:10,329 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 20:46:10,340 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 20:51:10,350 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 20:56:10,359 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 21:01:10,370 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 21:06:10,370 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 21:11:10,378 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 21:16:10,389 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 21:21:10,397 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 21:26:10,403 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 21:31:10,413 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 21:36:10,405 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 21:41:10,409 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 21:46:10,415 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 21:51:10,421 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 21:56:10,445 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 22:01:10,455 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 22:06:10,459 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 22:11:10,466 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 22:16:10,461 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 22:21:10,465 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 22:26:10,473 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 22:31:10,480 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 22:36:10,452 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 22:41:10,460 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 22:46:10,465 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 22:51:10,466 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 22:56:10,467 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 23:01:10,475 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 23:06:10,479 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 23:11:10,499 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 23:16:10,507 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 23:21:10,511 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 23:26:10,516 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 23:31:10,521 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 23:36:10,527 - INFO - 🌙 Market closed - paper trading paused
+2025-08-16 23:41:39,136 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 00:02:14,838 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 00:43:41,551 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 00:54:32,566 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 00:59:32,584 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 01:04:32,591 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 01:09:32,608 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 01:14:32,627 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 01:19:32,639 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 01:24:32,655 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 01:29:32,593 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 01:34:32,597 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 01:39:32,608 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 01:44:32,615 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 01:49:32,623 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 02:24:39,208 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 03:34:54,133 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 04:17:21,719 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 04:22:21,731 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 04:27:21,739 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 04:32:21,748 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 04:37:21,764 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 04:42:21,772 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 04:47:21,785 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 04:52:21,797 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 04:57:21,802 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 05:02:21,815 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 05:07:21,820 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 05:12:21,828 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 05:17:21,840 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 06:02:13,493 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 06:30:28,906 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 06:35:28,913 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 06:40:28,919 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 06:45:28,924 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 06:50:28,931 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 06:55:28,958 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 07:00:28,966 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 07:05:28,972 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 07:10:28,981 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 07:15:28,989 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 07:20:28,999 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 07:25:29,016 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 07:30:28,948 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 07:35:28,949 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 07:40:28,951 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 07:45:28,953 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 07:50:28,951 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 07:55:28,951 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 08:00:28,953 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 08:05:28,970 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 08:10:28,974 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 08:15:28,976 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 08:20:28,981 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 08:25:28,988 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 08:30:29,141 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 14:01:02,016 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-17 14:03:02,044 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-17 14:06:02,077 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-17 14:08:02,096 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-17 14:14:02,157 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-17 14:16:02,182 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-17 14:19:02,213 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-17 14:20:02,234 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-17 14:31:02,352 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-17 14:32:02,361 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-17 14:33:02,373 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-17 14:34:02,386 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-17 14:35:02,395 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-17 14:40:02,447 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-17 14:43:02,485 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-17 14:46:02,520 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-17 14:47:02,526 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-17 14:52:02,574 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-17 14:56:02,608 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-17 15:03:02,670 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-17 15:06:02,695 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-17 18:02:55,067 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 22:21:01,448 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 22:36:05,477 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 23:00:12,460 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 23:26:15,631 - INFO - 🌙 Market closed - paper trading paused
+2025-08-17 23:40:40,501 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 00:18:53,248 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 00:23:53,257 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 00:40:15,430 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 00:45:15,440 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 01:22:59,396 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 01:59:10,879 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 02:19:33,854 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 02:24:33,865 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 02:29:33,877 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 02:34:33,862 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 02:39:33,871 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 02:44:33,885 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 02:49:33,904 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 02:54:33,918 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 02:59:33,929 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 03:04:33,944 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 03:09:33,959 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 03:14:33,971 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 03:35:11,815 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 03:40:11,827 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 03:45:11,833 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 03:50:11,836 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 03:55:11,848 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 04:00:11,868 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 04:05:11,873 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 04:10:11,885 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 04:15:11,893 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 04:20:11,901 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 04:25:11,915 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 04:30:11,929 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 05:21:40,194 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 05:26:40,194 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 05:31:40,196 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 05:36:40,192 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 05:41:40,195 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 05:46:40,195 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 05:51:40,199 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 05:56:40,198 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 06:01:40,185 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 06:06:40,186 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 06:11:40,182 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 06:16:40,186 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 06:21:40,185 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 07:27:54,572 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 08:46:23,467 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 08:51:23,480 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 08:56:23,492 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 09:01:23,508 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-18 09:04:23,473 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-18 09:06:23,493 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-18 09:09:23,521 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-18 09:10:23,531 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-18 09:13:23,554 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-18 09:21:23,616 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-18 09:28:23,686 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-18 09:30:23,706 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-18 09:36:23,778 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-18 09:38:23,802 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-18 09:40:23,824 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-18 09:43:23,854 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-18 09:47:23,897 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-18 09:49:24,062 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-18 09:51:24,082 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-18 09:54:24,113 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-18 09:57:24,140 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-18 09:58:24,147 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-18 10:00:24,179 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-18 10:03:24,213 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-18 10:04:22,063 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-18 10:05:22,076 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-18 10:12:22,161 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-18 10:16:22,205 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-18 10:24:24,517 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-18 10:26:24,531 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-18 14:02:26,958 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-18 14:03:26,974 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-18 14:11:27,051 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-18 14:14:27,084 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-18 14:17:27,115 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-18 14:18:27,126 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-18 14:19:27,141 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-18 14:20:27,150 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-18 14:21:27,175 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-18 14:24:27,240 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-18 14:25:27,250 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-18 14:26:27,262 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-18 14:28:27,293 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-18 14:30:27,319 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-18 14:33:27,357 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-18 14:34:27,375 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-18 14:37:27,411 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-18 14:39:27,422 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-18 14:40:27,429 - INFO - 🎯 TRADING SIGNAL: 디어유 - ⚡ HIGH SURGE: 7.3x volume
+2025-08-18 14:40:27,429 - INFO - ✅ BUY: 24 shares of 디어유 @ ₩8,308 = ₩199,392
+2025-08-18 14:40:27,431 - INFO - 💰 Available Cash: ₩9,800,608
+2025-08-18 14:40:27,431 - INFO - 🎯 TRADING SIGNAL: 엔씨소프트 - 📈 SURGE: 4.8x volume
+2025-08-18 14:40:27,431 - INFO - ✅ BUY: 1 shares of 엔씨소프트 @ ₩287,895 = ₩287,895
+2025-08-18 14:40:27,431 - INFO - 💰 Available Cash: ₩9,512,713
+2025-08-18 14:40:27,431 - INFO - 🎯 TRADING SIGNAL: 에코프로비엠 - ⚡ HIGH SURGE: 7.2x volume
+2025-08-18 14:40:27,431 - INFO - ✅ BUY: 1 shares of 에코프로비엠 @ ₩179,518 = ₩179,518
+2025-08-18 14:40:27,431 - INFO - 💰 Available Cash: ₩9,333,195
+2025-08-18 14:40:27,431 - INFO - 🎯 TRADING SIGNAL: 와이지엔터테인먼트 - 📈 SURGE: 4.9x volume
+2025-08-18 14:40:27,431 - INFO - ✅ BUY: 4 shares of 와이지엔터테인먼트 @ ₩41,678 = ₩166,712
+2025-08-18 14:40:27,431 - INFO - 💰 Available Cash: ₩9,166,483
+2025-08-18 14:40:27,432 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-18 14:43:27,416 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-18 14:44:27,427 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-18 14:45:27,442 - INFO - 🎯 TRADING SIGNAL: 파마리서치 - ⚡ HIGH SURGE: 6.5x volume
+2025-08-18 14:45:27,442 - INFO - ✅ BUY: 1 shares of 파마리서치 @ ₩127,337 = ₩127,337
+2025-08-18 14:45:27,443 - INFO - 💰 Available Cash: ₩9,039,146
+2025-08-18 14:45:27,443 - INFO - 🎯 TRADING SIGNAL: 루닛 - ⚡ HIGH SURGE: 7.3x volume
+2025-08-18 14:45:27,443 - INFO - ✅ BUY: 4 shares of 루닛 @ ₩42,825 = ₩171,300
+2025-08-18 14:45:27,443 - INFO - 💰 Available Cash: ₩8,867,846
+2025-08-18 14:45:27,443 - INFO - 🎯 TRADING SIGNAL: 위메이드 - 📈 SURGE: 3.9x volume
+2025-08-18 14:45:27,443 - INFO - ✅ BUY: 3 shares of 위메이드 @ ₩44,879 = ₩134,637
+2025-08-18 14:45:27,443 - INFO - 💰 Available Cash: ₩8,733,209
+2025-08-18 14:45:27,443 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-18 14:50:27,498 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-18 14:53:27,534 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-18 14:54:27,548 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-18 14:55:27,564 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-18 14:59:27,623 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-18 15:01:27,649 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-18 15:06:27,707 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-18 15:07:27,720 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-18 15:08:27,733 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-18 15:10:27,762 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-18 15:11:27,778 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-18 15:12:27,791 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-18 15:13:27,804 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-18 15:19:27,961 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-18 15:21:27,989 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-18 15:24:28,032 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-18 15:25:28,046 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-18 15:28:28,096 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-18 15:30:28,124 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-18 15:31:28,138 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 15:36:28,156 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 15:41:28,104 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 15:46:28,106 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 15:51:28,109 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 15:56:28,111 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 16:01:28,116 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 16:06:28,119 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 16:11:28,159 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 16:16:28,169 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 16:21:28,172 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 16:26:28,179 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 16:31:28,187 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 16:36:28,195 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 16:41:28,202 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 16:46:28,187 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 16:51:28,196 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 16:56:28,203 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 17:01:28,209 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 17:06:28,215 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 17:11:28,222 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 17:16:28,228 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 17:21:28,235 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 17:26:28,241 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 17:31:28,248 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 17:36:28,251 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 17:41:28,275 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 17:46:28,284 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 17:51:28,295 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 17:56:28,307 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 18:01:28,318 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 18:06:28,368 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 18:11:28,381 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 18:16:28,393 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 18:21:28,406 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 18:26:28,418 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 18:31:28,433 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 18:36:28,445 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 18:41:28,479 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 18:46:28,494 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 18:51:28,508 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 18:56:28,505 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 19:01:28,513 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 19:06:28,525 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 19:11:28,536 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 19:16:28,549 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 19:21:28,559 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 19:26:28,572 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 19:31:28,584 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 19:36:28,687 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 19:41:28,708 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 19:46:28,728 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 19:51:28,742 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 19:56:28,715 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 20:01:28,726 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 20:06:28,737 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 20:11:26,517 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 20:16:26,526 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 20:21:26,536 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 20:26:45,478 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 20:47:38,149 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 20:52:38,134 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 21:28:14,791 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 22:04:59,130 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 22:09:59,133 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 22:14:59,136 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 22:19:59,138 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 22:24:59,145 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 22:29:59,152 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 22:34:59,064 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 22:39:59,064 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 22:44:59,064 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 22:49:59,060 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 22:54:59,059 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 22:59:59,057 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 23:04:59,054 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 23:25:09,444 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 23:30:09,443 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 23:35:09,443 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 23:40:09,446 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 23:45:09,467 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 23:50:09,480 - INFO - 🌙 Market closed - paper trading paused
+2025-08-18 23:55:09,487 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 00:00:09,494 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 00:05:09,534 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 00:10:09,541 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 00:15:09,545 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 00:20:09,704 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 01:17:38,845 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 02:27:50,504 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 04:10:42,384 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 05:07:31,439 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 05:12:31,433 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 05:17:31,370 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 05:22:31,362 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 05:27:31,355 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 05:32:31,348 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 05:37:31,334 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 05:42:31,325 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 05:47:29,383 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 05:52:29,370 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 05:57:29,358 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 06:02:31,605 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 07:09:44,800 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 07:45:19,362 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 07:50:19,367 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 07:55:19,392 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 08:00:19,400 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 08:05:19,406 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 08:10:15,434 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 08:15:15,439 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 08:20:15,441 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 08:25:19,318 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 08:30:19,328 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 08:35:19,338 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 08:40:19,362 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 08:47:45,601 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 08:52:45,618 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 08:57:45,630 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 09:11:45,778 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-19 09:13:45,808 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-19 09:14:45,835 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-19 09:24:45,999 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-19 09:29:46,075 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-19 09:31:46,106 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-19 09:32:46,110 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-19 09:39:46,208 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-19 09:41:46,240 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-19 09:44:46,288 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-19 09:47:46,333 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-19 09:51:46,376 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-19 09:52:46,394 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-19 09:58:46,496 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-19 10:03:46,570 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-19 10:04:46,588 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-19 10:09:46,649 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-19 10:16:46,767 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-19 10:17:46,774 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-19 10:19:46,806 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-19 10:25:46,894 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-19 10:27:46,930 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-19 10:28:46,947 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-19 10:30:46,983 - INFO - ✅ SELL: 4 shares of 와이지엔터테인먼트 @ ₩42,695
+2025-08-19 10:30:46,984 - INFO - 💚 P&L: ₩4,068 (+2.44%)
+2025-08-19 10:30:46,984 - INFO - 💰 Available Cash: ₩8,903,989
+2025-08-19 10:30:46,984 - INFO - ✅ SELL: 4 shares of 루닛 @ ₩41,412
+2025-08-19 10:30:46,984 - INFO - 💔 P&L: ₩-5,652 (-3.30%)
+2025-08-19 10:30:46,984 - INFO - 💰 Available Cash: ₩9,069,637
+2025-08-19 10:31:47,001 - INFO - ✅ SELL: 1 shares of 엔씨소프트 @ ₩286,356
+2025-08-19 10:31:47,001 - INFO - 💔 P&L: ₩-1,539 (-0.53%)
+2025-08-19 10:31:47,001 - INFO - 💰 Available Cash: ₩9,355,993
+2025-08-19 10:31:47,001 - INFO - ✅ SELL: 1 shares of 파마리서치 @ ₩125,350
+2025-08-19 10:31:47,001 - INFO - 💔 P&L: ₩-1,987 (-1.56%)
+2025-08-19 10:31:47,001 - INFO - 💰 Available Cash: ₩9,481,343
+2025-08-19 10:32:47,008 - INFO - ✅ SELL: 24 shares of 디어유 @ ₩8,345
+2025-08-19 10:32:47,009 - INFO - 💚 P&L: ₩888 (+0.45%)
+2025-08-19 10:32:47,009 - INFO - 💰 Available Cash: ₩9,681,623
+2025-08-19 10:33:47,024 - INFO - ✅ SELL: 1 shares of 에코프로비엠 @ ₩179,528
+2025-08-19 10:33:47,024 - INFO - 💚 P&L: ₩10 (+0.01%)
+2025-08-19 10:33:47,024 - INFO - 💰 Available Cash: ₩9,861,151
+2025-08-19 10:40:47,128 - INFO - ✅ SELL: 3 shares of 위메이드 @ ₩45,057
+2025-08-19 10:40:47,128 - INFO - 💚 P&L: ₩534 (+0.40%)
+2025-08-19 10:40:47,128 - INFO - 💰 Available Cash: ₩9,996,322
+2025-08-19 14:00:49,582 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-19 14:01:49,599 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-19 14:04:49,633 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-19 14:08:49,690 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-19 14:10:49,719 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-19 14:11:49,736 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-19 14:12:49,750 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-19 14:13:49,760 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-19 14:16:49,849 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-19 14:21:49,918 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-19 14:23:49,951 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-19 14:24:49,965 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-19 14:25:49,977 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-19 14:26:49,993 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-19 14:28:50,027 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-19 14:32:50,083 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-19 14:39:50,186 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-19 14:41:50,219 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-19 14:45:50,282 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-19 14:47:50,309 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-19 14:54:50,390 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-19 14:55:50,405 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-19 14:56:50,416 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-19 14:59:50,451 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-19 15:02:50,491 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-19 15:07:50,549 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-19 15:08:50,565 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-19 15:09:50,578 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-19 15:11:50,609 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-19 15:19:50,712 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-19 15:29:50,867 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-19 15:31:50,891 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 15:36:50,897 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 15:41:50,906 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 15:46:48,786 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 15:51:48,795 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 15:56:48,804 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 16:01:48,845 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 16:06:48,852 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 16:11:48,860 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 16:16:48,873 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 16:21:48,883 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 16:26:48,893 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 16:31:48,901 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 16:36:48,913 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 16:41:48,921 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 16:46:48,933 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 16:51:48,942 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 16:56:48,946 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 17:01:48,959 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 17:06:48,968 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 17:11:48,976 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 17:16:51,119 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 17:21:51,130 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 17:26:51,140 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 17:31:51,150 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 17:36:51,159 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 17:41:51,169 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 17:46:51,157 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 17:51:51,162 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 17:56:51,169 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 18:01:51,181 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 18:06:51,185 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 18:11:51,188 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 18:16:51,194 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 18:21:51,196 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 18:26:51,204 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 18:31:51,213 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 18:36:51,370 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 18:41:51,379 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 18:46:51,385 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 18:51:51,375 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 18:56:51,372 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 19:01:51,374 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 19:06:51,377 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 19:11:51,377 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 19:16:51,378 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 19:21:51,380 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 19:26:51,381 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 19:31:51,383 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 19:36:51,381 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 19:41:51,475 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 19:46:51,485 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 19:51:51,496 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 19:56:51,449 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 20:01:51,452 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 20:06:51,458 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 20:11:51,464 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 20:16:51,469 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 20:21:51,476 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 20:26:51,481 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 20:31:51,469 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 20:36:51,472 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 20:41:51,474 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 20:46:51,477 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 20:51:51,481 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 20:56:51,484 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 21:01:51,540 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 21:06:51,544 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 21:11:51,554 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 21:16:51,559 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 21:21:51,691 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 21:26:51,705 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 21:31:51,723 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 21:36:51,741 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 21:41:51,753 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 21:46:51,765 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 21:51:51,775 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 21:56:51,784 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 22:01:51,794 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 22:06:51,808 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 22:11:51,821 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 22:16:51,834 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 22:21:51,846 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 22:26:51,859 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 22:31:51,860 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 22:36:51,868 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 22:41:51,878 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 22:46:51,885 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 22:51:51,898 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 22:56:51,803 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 23:01:51,808 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 23:06:51,808 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 23:11:51,809 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 23:16:51,808 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 23:21:51,810 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 23:26:51,816 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 23:31:51,817 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 23:36:51,822 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 23:41:49,784 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 23:46:49,788 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 23:51:49,792 - INFO - 🌙 Market closed - paper trading paused
+2025-08-19 23:56:49,796 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 00:01:49,801 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 00:06:49,800 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 00:11:51,938 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 00:16:51,943 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 00:21:51,947 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 00:26:51,941 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 00:31:51,942 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 00:36:51,946 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 00:41:51,948 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 00:46:51,951 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 00:51:51,950 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 00:56:51,947 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 01:01:52,183 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 01:06:52,200 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 01:11:52,217 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 01:16:52,217 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 01:21:52,234 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 01:26:52,249 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 01:31:52,242 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 01:36:52,253 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 01:41:52,264 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 01:46:52,273 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 01:51:52,287 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 01:56:52,300 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 02:01:52,130 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 02:06:52,128 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 02:11:52,127 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 02:16:52,124 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 02:21:52,120 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 02:26:52,116 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 02:31:52,108 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 02:36:52,102 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 02:41:52,110 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 02:46:52,107 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 02:51:52,102 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 02:56:52,098 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 03:01:52,098 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 03:06:52,136 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 03:11:52,136 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 03:16:52,141 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 03:21:52,469 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 03:26:52,471 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 03:31:52,472 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 03:36:52,499 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 03:41:52,506 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 03:46:52,513 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 03:51:52,537 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 03:56:52,548 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 04:01:52,561 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 04:06:52,576 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 04:11:52,589 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 04:16:52,602 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 04:21:52,613 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 04:26:52,626 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 04:31:52,618 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 04:36:52,626 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 04:41:52,636 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 04:46:52,649 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 04:51:52,662 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 04:56:52,672 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 05:01:52,646 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 05:06:52,653 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 05:11:52,659 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 05:16:52,663 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 05:21:52,624 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 05:26:52,627 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 05:31:52,631 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 05:36:52,635 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 05:41:52,397 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 05:46:52,401 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 05:51:52,405 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 05:56:52,412 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 06:01:52,415 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 06:06:52,417 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 06:11:52,419 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 06:16:52,425 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 06:21:52,434 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 06:26:52,647 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 06:31:52,665 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 06:36:52,680 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 06:41:52,702 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 06:46:52,739 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 06:51:52,758 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 06:56:52,777 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 07:01:52,796 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 07:06:52,817 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 07:11:52,836 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 07:16:52,691 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 07:21:52,689 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 07:26:52,694 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 07:31:52,696 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 07:36:52,701 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 07:41:52,703 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 07:46:52,708 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 07:51:52,807 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 07:56:52,817 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 08:01:52,834 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 08:06:52,851 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 08:11:52,986 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 08:16:53,007 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 08:21:53,021 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 08:26:53,061 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 08:31:53,077 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 08:36:53,090 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 08:41:53,105 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 08:46:53,189 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 08:51:53,216 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 08:56:53,233 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 09:03:53,265 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-20 09:04:53,284 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-20 09:07:53,332 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-20 09:08:53,356 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-20 09:09:53,373 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-20 09:11:53,402 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-20 09:12:53,418 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-20 09:14:53,441 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-20 09:16:53,468 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-20 09:17:53,488 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-20 09:20:53,536 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-20 09:21:53,541 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-20 09:23:53,566 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-20 09:24:53,584 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-20 09:25:53,597 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-20 09:35:53,754 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-20 09:44:53,860 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-20 09:47:53,819 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-20 09:48:53,829 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-20 10:02:53,925 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-20 10:04:53,967 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-20 10:05:53,972 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-20 10:06:53,983 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-20 10:08:53,997 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-20 10:11:54,017 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-20 10:16:54,056 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-20 10:17:54,071 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-20 10:20:54,103 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-20 10:23:54,144 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-20 10:26:54,199 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-20 14:00:56,898 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-20 14:01:56,917 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-20 14:02:56,918 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-20 14:04:57,084 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-20 14:05:57,105 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-20 14:06:57,123 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-20 14:07:57,141 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-20 14:09:57,175 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-20 14:10:57,191 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-20 14:13:57,243 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-20 14:16:57,295 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-20 14:19:57,327 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-20 14:21:57,361 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-20 14:22:57,375 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-20 14:23:57,391 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-20 14:27:57,473 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-20 14:29:57,510 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-20 14:31:57,545 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-20 14:33:57,572 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-20 14:36:57,622 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-20 14:43:57,755 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-20 14:44:57,771 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-20 14:45:57,781 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-20 14:46:57,795 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-20 14:47:57,813 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-20 14:52:57,903 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-20 14:54:57,930 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-20 14:56:57,955 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-20 14:58:57,984 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-20 15:00:57,950 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-20 15:03:57,991 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-20 15:04:58,006 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-20 15:08:58,053 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-20 15:09:58,069 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-20 15:13:58,125 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-20 15:17:58,155 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-20 15:19:58,181 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-20 15:21:58,206 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-20 15:26:58,269 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-20 15:27:58,283 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-20 15:31:58,317 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 15:36:58,316 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 15:41:58,316 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 15:46:58,316 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 15:51:58,317 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 15:56:58,314 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 16:01:58,314 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 16:06:58,324 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 16:11:58,347 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 16:16:58,349 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 16:21:58,356 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 16:26:58,362 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 16:31:58,366 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 16:36:58,372 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 16:41:58,380 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 16:46:58,383 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 16:51:58,474 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 16:56:58,481 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 17:01:58,493 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 17:06:58,503 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 17:11:58,581 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 17:16:58,591 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 17:21:58,602 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 17:26:58,621 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 17:31:58,637 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 17:36:58,650 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 17:41:58,662 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 17:46:58,701 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 17:51:58,723 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 17:56:58,737 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 18:01:58,757 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 18:06:58,782 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 18:11:58,798 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 18:16:58,814 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 18:21:58,833 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 18:26:58,852 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 18:31:58,870 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 18:36:58,891 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 18:41:58,897 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 18:46:58,914 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 18:51:58,928 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 18:56:58,945 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 19:01:58,964 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 19:06:58,835 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 19:11:58,837 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 19:16:58,840 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 19:21:58,843 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 19:26:58,847 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 19:31:58,849 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 19:36:58,854 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 19:41:58,923 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 19:46:58,935 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 19:51:58,944 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 19:56:58,955 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 20:01:58,968 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 20:06:58,980 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 20:11:58,998 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 20:16:59,003 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 20:21:59,013 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 20:26:59,024 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 20:31:59,034 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 20:36:59,064 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 20:41:59,072 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 20:46:59,084 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 20:51:59,097 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 20:56:59,107 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 21:01:59,112 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 21:06:59,121 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 21:11:59,136 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 21:16:59,149 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 21:21:59,163 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 21:26:59,177 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 21:31:59,191 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 21:36:59,205 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 21:41:59,236 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 21:46:59,250 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 21:51:59,264 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 21:56:59,280 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 22:01:59,301 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 22:06:59,318 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 22:11:59,334 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 22:16:59,346 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 22:21:59,307 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 22:26:59,317 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 22:31:59,330 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 22:36:59,344 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 22:41:59,375 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 22:46:59,391 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 22:51:59,402 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 22:56:59,416 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 23:01:59,438 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 23:06:59,449 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 23:11:59,460 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 23:16:59,474 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 23:21:59,489 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 23:26:59,502 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 23:31:59,517 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 23:36:59,530 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 23:41:59,545 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 23:46:59,561 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 23:51:59,577 - INFO - 🌙 Market closed - paper trading paused
+2025-08-20 23:56:59,589 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 00:01:59,601 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 00:06:59,614 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 00:11:59,628 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 00:16:59,641 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 00:21:59,655 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 00:26:59,669 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 00:31:59,682 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 00:36:59,695 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 00:41:59,708 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 00:46:59,718 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 00:51:59,733 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 00:56:59,745 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 01:01:59,757 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 01:06:59,768 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 01:11:59,782 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 01:16:59,797 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 01:21:59,811 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 01:26:59,827 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 01:31:59,840 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 01:36:59,850 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 01:41:59,759 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 01:46:59,764 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 01:51:59,771 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 01:56:59,775 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 02:01:59,779 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 02:06:59,779 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 02:11:59,785 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 02:16:59,790 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 02:21:59,793 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 02:26:59,795 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 02:31:59,980 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 02:36:59,979 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 02:41:59,982 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 02:46:59,944 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 02:51:59,936 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 02:56:59,929 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 03:01:59,737 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 03:06:59,731 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 03:11:59,724 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 03:16:59,937 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 03:21:59,957 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 03:26:59,976 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 03:31:59,771 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 03:36:59,763 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 03:58:56,559 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 04:03:56,600 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 04:08:56,623 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 04:13:56,637 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 04:18:56,575 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 04:23:56,584 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 04:28:56,592 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 04:33:56,599 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 04:38:56,603 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 04:43:56,610 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 04:48:56,615 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 04:53:56,614 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 04:58:56,620 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 05:54:42,156 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 07:00:03,370 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 07:05:03,380 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 07:10:03,387 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 07:15:03,397 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 07:20:03,400 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 07:25:03,407 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 07:30:03,419 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 07:35:03,370 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 07:40:03,372 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 07:45:03,375 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 07:50:03,378 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 07:55:03,381 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 08:00:03,387 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 08:05:03,392 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 08:55:10,006 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 09:03:10,055 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-21 09:04:10,060 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-21 09:05:10,071 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-21 09:10:10,129 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-21 09:11:10,148 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-21 09:13:10,176 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-21 09:14:10,191 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-21 09:15:10,208 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-21 09:16:10,223 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-21 09:19:10,258 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-21 09:23:10,312 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-21 09:24:10,327 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-21 09:25:10,342 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-21 09:27:10,302 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-21 09:31:10,362 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-21 09:35:10,419 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-21 09:36:10,437 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-21 09:40:10,492 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-21 09:41:10,505 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-21 09:45:10,550 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-21 09:48:10,601 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-21 09:49:10,611 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-21 09:53:10,660 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-21 09:54:10,675 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-21 09:55:10,693 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-21 10:00:10,747 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-21 10:01:10,761 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-21 10:11:10,847 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-21 10:13:10,862 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-21 10:19:10,914 - WARNING - ❌ Stock 005930 not in watchlist
+2025-08-21 10:21:10,880 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-21 10:24:10,904 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-21 10:27:10,943 - WARNING - ❌ Stock 035420 not in watchlist
+2025-08-21 10:29:10,960 - WARNING - ❌ Stock 000660 not in watchlist
+2025-08-21 14:00:13,831 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-21 14:02:13,860 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-21 14:06:13,924 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-21 14:08:13,950 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-21 14:12:14,004 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-21 14:13:14,019 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-21 14:15:14,167 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-21 14:19:14,240 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-21 14:21:14,267 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-21 14:22:14,283 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-21 14:23:14,295 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-21 14:24:14,306 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-21 14:26:14,335 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-21 14:30:14,391 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-21 14:32:14,420 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-21 14:34:14,447 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-21 14:36:14,471 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-21 14:40:14,532 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-21 14:42:14,559 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-21 14:43:14,577 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-21 14:44:14,589 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-21 14:45:14,603 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-21 14:47:14,627 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-21 14:48:14,643 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-21 14:51:14,604 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-21 14:57:14,679 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-21 14:58:14,692 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-21 15:00:14,713 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-21 15:02:14,742 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-21 15:05:14,785 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-21 15:06:14,815 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-21 15:10:14,862 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-21 15:12:14,897 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-21 15:14:14,919 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-21 15:15:14,940 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-21 15:16:14,947 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-21 15:19:14,981 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-21 15:25:15,047 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-21 15:26:15,055 - WARNING - ❌ Stock 207940 not in watchlist
+2025-08-21 15:27:15,067 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-21 15:29:15,059 - WARNING - ❌ Stock 051910 not in watchlist
+2025-08-21 15:30:15,066 - WARNING - ❌ Stock 068270 not in watchlist
+2025-08-21 15:31:15,076 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 15:36:15,079 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 15:41:15,077 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 15:46:15,082 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 15:51:15,130 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 15:56:15,140 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 16:01:15,147 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 16:06:15,137 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 16:11:15,141 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 16:16:15,146 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 16:21:15,155 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 16:26:15,160 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 16:31:15,165 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 16:36:15,172 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 16:41:15,181 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 16:46:15,183 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 16:51:15,185 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 16:56:15,193 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 17:01:15,203 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 17:06:15,211 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 17:11:15,219 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 17:16:15,231 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 17:21:15,238 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 17:26:15,247 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 17:31:15,258 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 17:36:15,268 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 17:41:15,276 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 17:46:15,284 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 17:51:15,461 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 17:56:15,481 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 18:01:15,501 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 18:06:15,518 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 18:11:15,477 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 18:16:15,482 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 18:21:15,487 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 18:26:15,524 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 18:31:15,534 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 18:36:15,548 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 18:41:15,558 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 18:46:15,528 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 18:51:15,535 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 18:56:15,543 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 19:01:15,596 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 19:06:15,604 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 19:11:15,614 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 19:16:15,626 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 19:21:15,639 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 19:26:15,651 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 19:31:15,661 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 19:36:15,671 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 19:41:15,662 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 19:46:15,675 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 19:51:15,689 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 19:56:15,693 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 20:01:15,715 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 20:06:15,725 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 20:11:15,735 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 20:16:15,743 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 20:21:15,750 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 20:26:15,761 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 20:31:15,770 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 20:36:15,792 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 20:41:15,817 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 20:46:15,822 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 20:51:15,836 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 20:56:15,846 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 21:01:15,860 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 21:06:15,865 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 21:11:15,874 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 21:16:15,890 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 21:21:15,906 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 21:26:13,805 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 21:31:13,816 - INFO - 🌙 Market closed - paper trading paused
+2025-08-21 21:36:13,821 - INFO - 🌙 Market closed - paper trading paused

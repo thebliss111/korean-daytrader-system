@@ -1,0 +1,87 @@
+2025-08-28 23:11:43,011 - INFO - 🚀 Starting Active Korean Trading Session
+2025-08-28 23:11:43,011 - INFO - ============================================================
+2025-08-28 23:11:43,011 - INFO - 📊 Generating Korean market data...
+2025-08-28 23:11:43,027 - INFO - 🔍 Screening for buy signals...
+2025-08-28 23:11:43,046 - INFO - ✅ BUY 012330: 316 shares @ ₩47,424 (Score: 75)
+2025-08-28 23:11:43,046 - INFO - ✅ BUY 000660: 115 shares @ ₩130,239 (Score: 70)
+2025-08-28 23:11:43,046 - INFO - ✅ BUY 028260: 161 shares @ ₩92,703 (Score: 70)
+2025-08-28 23:11:43,046 - INFO - ✅ BUY 051910: 29 shares @ ₩510,627 (Score: 65)
+2025-08-28 23:11:43,046 - INFO - ✅ BUY 096770: 299 shares @ ₩50,148 (Score: 45)
+2025-08-28 23:11:43,048 - INFO - 📊 Session completed in 0.0 seconds
+2025-08-28 23:11:43,048 - INFO - 📁 Report saved to: active_trading_session_20250828_231143.json
+2025-08-28 23:12:03,388 - INFO - 🚀 Starting Active Korean Trading Session
+2025-08-28 23:12:03,388 - INFO - ============================================================
+2025-08-28 23:12:03,388 - INFO - 📊 Generating Korean market data...
+2025-08-28 23:12:03,412 - INFO - 🔍 Screening for buy signals...
+2025-08-28 23:12:03,440 - INFO - ✅ BUY 017670: 282 shares @ ₩53,022 (Score: 75)
+2025-08-28 23:12:03,440 - INFO - ✅ BUY 028260: 266 shares @ ₩56,214 (Score: 70)
+2025-08-28 23:12:03,440 - INFO - ✅ BUY 012330: 236 shares @ ₩63,435 (Score: 70)
+2025-08-28 23:12:03,440 - INFO - ✅ BUY 010950: 312 shares @ ₩47,926 (Score: 70)
+2025-08-28 23:12:03,440 - INFO - ✅ BUY 035420: 75 shares @ ₩199,381 (Score: 65)
+2025-08-28 23:12:03,442 - INFO - 📊 Session completed in 0.1 seconds
+2025-08-28 23:12:03,442 - INFO - 📁 Report saved to: active_trading_session_20250828_231203.json
+2025-08-28 23:12:39,975 - INFO - 🚀 Starting Active Korean Trading Session
+2025-08-28 23:12:39,975 - INFO - ============================================================
+2025-08-28 23:12:39,975 - INFO - 📊 Generating Korean market data...
+2025-08-28 23:12:39,992 - INFO - 🔍 Screening for buy signals...
+2025-08-28 23:12:40,019 - INFO - ✅ BUY 017670: 366 shares @ ₩40,886 (Score: 100)
+2025-08-28 23:12:40,019 - INFO - ✅ BUY 010950: 253 shares @ ₩59,244 (Score: 90)
+2025-08-28 23:12:40,019 - INFO - ✅ BUY 000660: 95 shares @ ₩156,616 (Score: 80)
+2025-08-28 23:12:40,019 - INFO - ✅ BUY 068270: 290 shares @ ₩51,558 (Score: 80)
+2025-08-28 23:12:40,019 - INFO - ✅ BUY 035720: 370 shares @ ₩40,442 (Score: 70)
+2025-08-28 23:12:40,020 - INFO - 📊 Session completed in 0.0 seconds
+2025-08-28 23:12:40,020 - INFO - 📁 Report saved to: active_trading_session_20250828_231240.json
+2025-08-28 23:13:29,293 - INFO - 🚀 Starting Fixed Integrated Professional Trading Session
+2025-08-28 23:13:29,293 - INFO - ======================================================================
+2025-08-28 23:13:29,293 - INFO - 📊 Phase 1: Market Health Assessment
+2025-08-28 23:13:29,293 - INFO - 📊 Market Health Score: 85/100
+2025-08-28 23:13:29,293 - INFO - 🎯 Phase 2: Sector Leadership Analysis
+2025-08-28 23:13:29,293 - INFO - 🎯 Leading Sectors: Technology, Chemical, Automotive
+2025-08-28 23:13:29,293 - INFO - 🔍 Phase 3: Comprehensive Stock Screening
+2025-08-28 23:13:29,293 - INFO - 🚀 Starting Active Korean Trading Session
+2025-08-28 23:13:29,293 - INFO - ============================================================
+2025-08-28 23:13:29,293 - INFO - 📊 Generating Korean market data...
+2025-08-28 23:13:29,307 - INFO - 🔍 Screening for buy signals...
+2025-08-28 23:13:29,327 - INFO - ✅ BUY 035720: 241 shares @ ₩62,159 (Score: 80)
+2025-08-28 23:13:29,327 - INFO - ✅ BUY 028260: 243 shares @ ₩61,633 (Score: 70)
+2025-08-28 23:13:29,327 - INFO - ✅ BUY 003670: 318 shares @ ₩47,063 (Score: 70)
+2025-08-28 23:13:29,327 - INFO - ✅ BUY 009150: 214 shares @ ₩69,861 (Score: 70)
+2025-08-28 23:13:29,327 - INFO - ✅ BUY 051910: 26 shares @ ₩563,174 (Score: 65)
+2025-08-28 23:13:29,328 - INFO - 📊 Session completed in 0.0 seconds
+2025-08-28 23:13:29,328 - INFO - 📁 Report saved to: active_trading_session_20250828_231329.json
+2025-08-28 23:13:29,328 - INFO - 💡 Phase 4: Trading Decision Engine
+2025-08-28 23:13:29,329 - INFO - 💡 Buy Signals Generated: 5
+2025-08-28 23:13:29,329 - INFO - 💡 Sell Signals Generated: 0
+2025-08-28 23:13:29,329 - INFO - ⚖️ Phase 5: Risk-Managed Execution
+2025-08-28 23:13:29,329 - INFO - ⚖️ Trades Executed: 5
+2025-08-28 23:13:29,329 - INFO - 📈 Phase 6: Performance Analysis
+2025-08-28 23:13:29,329 - INFO - 📈 Portfolio Value: ₩100,000,000
+2025-08-28 23:13:29,329 - INFO - 📈 Daily P&L: ₩+0
+2025-08-28 23:13:29,329 - INFO - ✅ Professional trading session completed
+2025-08-28 23:13:57,391 - INFO - 🚀 Starting Fixed Integrated Professional Trading Session
+2025-08-28 23:13:57,391 - INFO - ======================================================================
+2025-08-28 23:13:57,391 - INFO - 📊 Phase 1: Market Health Assessment
+2025-08-28 23:13:57,391 - INFO - 📊 Market Health Score: 85/100
+2025-08-28 23:13:57,391 - INFO - 🎯 Phase 2: Sector Leadership Analysis
+2025-08-28 23:13:57,391 - INFO - 🎯 Leading Sectors: Technology, Chemical, Automotive
+2025-08-28 23:13:57,392 - INFO - 🔍 Phase 3: Comprehensive Stock Screening
+2025-08-28 23:13:57,392 - INFO - 🚀 Starting Active Korean Trading Session
+2025-08-28 23:13:57,392 - INFO - ============================================================
+2025-08-28 23:13:57,392 - INFO - 📊 Generating Korean market data...
+2025-08-28 23:13:57,409 - INFO - 🔍 Screening for buy signals...
+2025-08-28 23:13:57,432 - INFO - ✅ BUY 035420: 111 shares @ ₩134,326 (Score: 75)
+2025-08-28 23:13:57,432 - INFO - ✅ BUY 035720: 286 shares @ ₩52,399 (Score: 75)
+2025-08-28 23:13:57,432 - INFO - ✅ BUY 010950: 257 shares @ ₩58,188 (Score: 75)
+2025-08-28 23:13:57,432 - INFO - ✅ BUY 028260: 204 shares @ ₩73,249 (Score: 70)
+2025-08-28 23:13:57,432 - INFO - ✅ BUY 009150: 304 shares @ ₩49,199 (Score: 70)
+2025-08-28 23:13:57,433 - INFO - 📊 Session completed in 0.0 seconds
+2025-08-28 23:13:57,433 - INFO - 📁 Report saved to: active_trading_session_20250828_231357.json
+2025-08-28 23:13:57,433 - INFO - 💡 Phase 4: Trading Decision Engine
+2025-08-28 23:13:57,433 - INFO - 💡 Buy Signals Generated: 5
+2025-08-28 23:13:57,433 - INFO - 💡 Sell Signals Generated: 0
+2025-08-28 23:13:57,434 - INFO - ⚖️ Phase 5: Risk-Managed Execution
+2025-08-28 23:13:57,434 - INFO - ⚖️ Trades Executed: 5
+2025-08-28 23:13:57,434 - INFO - 📈 Phase 6: Performance Analysis
+2025-08-28 23:13:57,434 - INFO - 📈 Portfolio Value: ₩100,000,000
+2025-08-28 23:13:57,434 - INFO - 📈 Daily P&L: ₩+0
+2025-08-28 23:13:57,434 - INFO - ✅ Professional trading session completed

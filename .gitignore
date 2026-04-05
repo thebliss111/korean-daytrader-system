@@ -65,3 +65,7 @@ htmlcov/
 .mypy_cache/
 .dmypy.json
 dmypy.json
+*.token_cache
+.kis_*_token_cache
+*.key
+*.pem

@@ -1,0 +1,180 @@
+# AI Evolution Trading System - Default Configuration
+# This file contains all default settings for the trading system
+
+# System Settings
+system:
+  name: "AI Evolution Trading System"
+  version: "3.0.0"
+  mode: "paper"  # paper or live
+  debug: false
+  log_level: "INFO"
+
+# Paper Trading Settings
+paper_trading:
+  initial_capital: 10_000_000  # ₩10M starting capital
+  trading_threshold: 0.6       # 60% score required for trades
+  max_positions: 5             # Maximum concurrent positions
+  position_size_percent: 15    # 15% of capital per position
+  
+  # Risk Management
+  stop_loss_percent: 8         # -8% stop loss
+  take_profit_percent: 15      # +15% profit target
+  max_holding_days: 30         # 30 days maximum hold
+  
+  # Data Settings
+  data_source: "yahoo"         # yahoo or ki_api
+  lookback_days: 365          # Days of historical data
+  update_frequency: 3600      # 1 hour for more responsive paper trading
+
+# Strategies Configuration
+strategies:
+  haseunghoon:
+    enabled: true
+    weight: 40                 # 40% weight in combined strategy
+    min_volume_ratio: 1.5      # 1.5x average volume
+    min_momentum_5d: 3.0       # 3% minimum 5-day gain
+    golden_line_weight: 0.3    # Golden line importance
+    volume_surge_weight: 0.3   # Volume surge importance
+    momentum_weight: 0.4       # Momentum importance
+    
+  minervini:
+    enabled: true
+    weight: 40                 # 40% weight in combined strategy
+    min_rs_rating: 70          # Minimum relative strength
+    min_base_length: 20        # Minimum base length (days)
+    max_correction: 35         # Maximum correction (%)
+    ma_alignment_weight: 0.4   # MA alignment importance
+    relative_strength_weight: 0.3  # RS importance
+    volume_expansion_weight: 0.3   # Volume importance
+    
+  technical:
+    enabled: true
+    weight: 20                 # 20% weight in combined strategy
+    rsi_oversold: 30          # RSI oversold level
+    rsi_overbought: 70        # RSI overbought level
+    trend_strength_min: 0.3   # Minimum trend strength
+
+# Market Data
+market:
+  # Korean Stock Universe
+  symbols:
+    - "005930.KS"  # Samsung Electronics
+    - "000660.KS"  # SK Hynix
+    - "035420.KS"  # NAVER
+    - "096770.KS"  # SK Innovation
+    - "028260.KS"  # Samsung C&T
+    - "066570.KS"  # LG Electronics
+    - "055550.KS"  # Shinhan Financial
+    - "105560.KS"  # KB Financial
+    - "012330.KS"  # Hyundai Mobis
+    - "003550.KS"  # LG Corp
+    - "161390.KS"  # Hanyang Securities
+    - "036460.KS"  # Korea Gas Corp
+    - "097950.KS"  # CJ CheilJedang
+    - "068270.KS"  # Celltrion
+    - "207940.KS"  # Samsung Biologics
+    
+  # Market Hours (KST)
+  trading_hours:
+    start: "09:00"
+    end: "15:20"
+    timezone: "Asia/Seoul"
+    
+  # Market Analysis
+  market_index: "^KS11"        # KOSPI index
+  benchmark_lookback: 200      # Days for market analysis
+
+# Backtesting Configuration
+backtest:
+  # Time Range
+  start_date: "2010-01-01"
+  end_date: "2024-12-31"
+  initial_capital: 100_000_000  # ₩100M for backtests
+  
+  # Execution Settings
+  commission_rate: 0.0015      # 0.15% commission
+  slippage_rate: 0.001         # 0.1% slippage
+  
+  # Analysis Settings
+  benchmark: "^KS11"           # Compare to KOSPI
+  risk_free_rate: 0.02         # 2% risk-free rate
+  
+  # Report Generation
+  generate_reports: true
+  report_format: ["json", "csv", "html"]
+  save_trades: true
+
+# Logging Configuration
+logging:
+  level: "INFO"                # DEBUG, INFO, WARNING, ERROR
+  format: "structured"         # structured or simple
+  file_rotation: true
+  max_file_size: "10MB"
+  backup_count: 5
+  
+  # Log Categories
+  categories:
+    trading: true
+    strategy: true
+    market_data: true
+    performance: true
+    errors: true
+
+# Performance Monitoring
+monitoring:
+  enable_metrics: true
+  update_interval: 300         # 5 minutes
+  
+  # Alerts
+  enable_alerts: false
+  alert_email: null
+  
+  # Thresholds
+  max_drawdown_alert: 10       # Alert at 10% drawdown
+  min_win_rate_alert: 50       # Alert if win rate < 50%
+
+# Data Storage
+storage:
+  base_directory: "data"
+  
+  # File Management
+  auto_cleanup: true
+  max_age_days: 30             # Clean files older than 30 days
+  compress_old_files: true
+  
+  # Backup Settings
+  enable_backup: true
+  backup_interval: "daily"
+  backup_retention: 7          # Keep 7 days of backups
+
+# Advanced Settings (Use with caution)
+advanced:
+  # Threading
+  max_workers: 4
+  async_timeout: 30
+  
+  # Memory Management
+  max_memory_usage: "1GB"
+  gc_interval: 3600            # Garbage collection interval
+  
+  # Debugging
+  enable_profiling: false
+  profile_output: "profiles"
+  
+  # Experimental Features
+  enable_ml_features: false
+  enable_sentiment_analysis: false
+  enable_correlation_analysis: false
+
+# Environment Overrides
+# These settings can be overridden by environment variables
+# Format: SECTION_KEY (e.g., SYSTEM_MODE, PAPER_TRADING_INITIAL_CAPITAL)
+env_overrides:
+  - "system.mode"
+  - "system.debug"
+  - "paper_trading.initial_capital"
+  - "paper_trading.trading_threshold"
+  - "strategies.haseunghoon.enabled"
+  - "strategies.minervini.enabled"
+  - "logging.level"
+  - "monitoring.enable_alerts"

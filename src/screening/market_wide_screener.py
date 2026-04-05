@@ -292,6 +292,12 @@ class MarketWideScreener:
             # Score using Ha Seung-hoon methodology
             ha_scores = self._score_ha_methodology(ha_indicators)
             
+            # Also calculate Minervini score for dual-strategy approach
+            minervini_scores = self._score_minervini_methodology(ha_indicators)
+            
+            # Combined score (Ha's system uses 50/50 weighting)
+            combined_score = (ha_scores['ha_score'] * 0.5) + (minervini_scores['minervini_score'] * 0.5)
+            
             # Create candidate
             candidate = MarketCandidate(
                 symbol=symbol,
@@ -309,18 +315,18 @@ class MarketWideScreener:
                 price_vs_ma50=ha_indicators['price_vs_ma50'],
                 volatility_20d=ha_indicators['volatility_20d'],
                 rs_rating=ha_indicators['rs_rating'],
-                ha_momentum_score=ha_scores['momentum_score'],
-                ha_volume_score=ha_scores['volume_score'],
-                ha_technical_score=ha_scores['technical_score'],
-                ha_combined_score=ha_scores['combined_score'],
-                ha_qualified=ha_scores['combined_score'] >= self.ha_qualification_threshold,
+                ha_momentum_score=ha_scores['ha_score'],
+                ha_volume_score=0,  # Will be calculated separately if needed
+                ha_technical_score=0,  # Will be calculated separately if needed
+                ha_combined_score=combined_score,
+                ha_qualified=combined_score >= self.ha_qualification_threshold,
                 buy_signal=False,  # Will be determined later
                 sell_signal=False,
                 risk_level="MEDIUM",  # Will be calculated
                 position_size=0.15,   # Default 15%
                 stop_loss=0.08,       # 8% stop loss
                 take_profit=0.15,     # 15% take profit
-                screening_reasons=ha_scores['reasons'],
+                screening_reasons=ha_scores['reasons'] + minervini_scores['reasons'],
                 timestamp=datetime.now()
             )
             
@@ -502,91 +508,117 @@ class MarketWideScreener:
             return 50
     
     def _score_ha_methodology(self, indicators: Dict[str, float]) -> Dict[str, Any]:
-        """Score stock using Ha Seung-hoon methodology"""
+        """Score stock using EXACT Ha Seung-hoon methodology from working AI system"""
         
-        # Momentum Score (0-40 points) - Ha's primary focus
-        momentum_score = 0
+        score = 0
         reasons = []
         
-        # 1-month momentum (0-25 points)
+        # 1. Strong Momentum (0-30 points) - PRIMARY FOCUS
         momentum_1m = indicators['momentum_1m']
         if momentum_1m > 20:
-            momentum_score += 25
+            score += 30
             reasons.append(f"강한 1개월 모멘텀 ({momentum_1m:.1f}%)")
         elif momentum_1m > 10:
-            momentum_score += 20
+            score += 20
             reasons.append(f"양호한 1개월 모멘텀 ({momentum_1m:.1f}%)")
         elif momentum_1m > 5:
-            momentum_score += 15
-        elif momentum_1m > 0:
-            momentum_score += 10
+            score += 10
         
-        # 3-month momentum (0-15 points)
-        momentum_3m = indicators['momentum_3m']
-        if momentum_3m > 30:
-            momentum_score += 15
-            reasons.append("3개월 강세")
-        elif momentum_3m > 15:
-            momentum_score += 10
-        elif momentum_3m > 0:
-            momentum_score += 5
-        
-        # Volume Score (0-30 points) - Critical for Ha's methodology
-        volume_score = 0
+        # 2. Volume Surge Detection (0-25 points) - CONFIRMATION
         volume_ratio = indicators['volume_ratio']
-        
         if volume_ratio > 3:
-            volume_score += 30
+            score += 25
             reasons.append(f"거래량 급증 ({volume_ratio:.1f}배)")
         elif volume_ratio > 2:
-            volume_score += 25
+            score += 20
             reasons.append(f"거래량 증가 ({volume_ratio:.1f}배)")
         elif volume_ratio > 1.5:
-            volume_score += 20
-        elif volume_ratio > 1.2:
-            volume_score += 15
-        elif volume_ratio > 1:
-            volume_score += 10
+            score += 15
         
-        # Technical Score (0-30 points)
-        technical_score = 0
-        
-        # Price vs MA20 (0-15 points)
+        # 3. Price vs Moving Average (0-20 points) - TREND CONFIRMATION
         price_vs_ma20 = indicators['price_vs_ma20']
         if price_vs_ma20 > 5:
-            technical_score += 15
+            score += 20
             reasons.append("20일선 상회")
         elif price_vs_ma20 > 0:
-            technical_score += 10
-        elif price_vs_ma20 > -2:
-            technical_score += 5
+            score += 15
         
-        # RSI (0-10 points)
+        # 4. RSI Momentum (0-15 points) - TIMING
         rsi = indicators['rsi']
         if 50 < rsi < 70:
-            technical_score += 10
+            score += 15
             reasons.append(f"건전한 RSI ({rsi:.0f})")
-        elif 45 < rsi < 75:
-            technical_score += 7
         elif 40 < rsi < 80:
-            technical_score += 5
+            score += 10
         
-        # Relative strength (0-5 points)
-        rs_rating = indicators['rs_rating']
-        if rs_rating > 80:
-            technical_score += 5
-            reasons.append("상대강도 우수")
-        elif rs_rating > 60:
-            technical_score += 3
-        
-        # Combined score
-        combined_score = momentum_score + volume_score + technical_score
+        # 5. 3-Month Trend (0-10 points) - LONG-TERM CONFIRMATION
+        momentum_3m = indicators['momentum_3m']
+        if momentum_3m > 30:
+            score += 10
+            reasons.append("3개월 강세")
+        elif momentum_3m > 15:
+            score += 5
         
         return {
-            'momentum_score': momentum_score,
-            'volume_score': volume_score,
-            'technical_score': technical_score,
-            'combined_score': combined_score,
+            'ha_score': score,
+            'reasons': reasons
+        }
+    
+    def _score_minervini_methodology(self, indicators: Dict[str, float]) -> Dict[str, Any]:
+        """Score using Minervini SEPA methodology (Ha's system uses this for confirmation)"""
+        
+        score = 0
+        reasons = []
+        
+        # 1. Stage 2 Uptrend (0-25 points)
+        price_vs_ma50 = indicators['price_vs_ma50']
+        price_vs_ma20 = indicators['price_vs_ma20']
+        
+        if price_vs_ma50 > 0 and price_vs_ma20 > price_vs_ma50:
+            score += 25
+            reasons.append("Stage 2 상승추세")
+        elif price_vs_ma50 > 0:
+            score += 15
+            reasons.append("50일선 상회")
+        
+        # 2. Relative Strength (0-30 points)
+        momentum_3m = indicators['momentum_3m']
+        if momentum_3m > 40:
+            score += 30
+            reasons.append(f"강한 상대강도 ({momentum_3m:.1f}%)")
+        elif momentum_3m > 25:
+            score += 20
+            reasons.append(f"양호한 상대강도 ({momentum_3m:.1f}%)")
+        elif momentum_3m > 10:
+            score += 10
+        
+        # 3. Price Strength vs 52-Week Range (0-20 points)
+        # Simplified using RS rating as proxy
+        rs_rating = indicators['rs_rating']
+        if rs_rating > 80:
+            score += 20
+            reasons.append("52주 고점 근접")
+        elif rs_rating > 60:
+            score += 15
+        
+        # 4. Volume Confirmation (0-15 points)
+        volume_ratio = indicators['volume_ratio']
+        if volume_ratio > 1.5:
+            score += 15
+            reasons.append("거래량 확인")
+        elif volume_ratio > 1.2:
+            score += 10
+        
+        # 5. Technical Momentum (0-10 points)
+        rsi = indicators['rsi']
+        if 45 < rsi < 65:
+            score += 10
+            reasons.append("기술적 모멘텀")
+        elif 40 < rsi < 70:
+            score += 5
+        
+        return {
+            'minervini_score': score,
             'reasons': reasons
         }
     

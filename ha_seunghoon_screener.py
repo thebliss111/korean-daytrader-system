@@ -39,18 +39,18 @@ class HaSeungHoonScreener:
         self.base_url = os.getenv('KI_BASE_URL')
         self.access_token = None
         
-        # Screening Universe (expandable)
-        self.kospi_top_50 = [
-            "005930", "000660", "035420", "207940", "006400",  # Samsung group + tech
-            "051910", "028260", "068270", "035720", "003670",  # Large caps
-            "096770", "034020", "015760", "018260", "032830",  # Mid caps
-            "066570", "009150", "017670", "030200", "010950",  # Industrial
-            "011170", "086790", "180640", "047810", "361610",  # Financial
-            "003490", "012330", "024110", "009830", "000270",  # Consumer
-            "316140", "004170", "001570", "323410", "010140",  # Materials
-            "036570", "011780", "000100", "267250", "021240",  # Utilities
-            "029780", "069960", "042700", "034730", "003550",  # Energy
-            "138040", "000880", "105560", "097950", "071050"   # Others
+        # Day Trading Optimized Universe (High volatility mid-caps)
+        self.day_trading_universe = [
+            # Very high volatility gaming & biotech
+            "112040", "214450", "247540", "122870", "376300",
+            
+            # High volatility tech & growth
+            "036570", "251270", "328130", "450080", "086520", 
+            "352820", "039030", "060280", "263750", "950140",
+            
+            # Medium volatility with good momentum
+            "000990", "108230", "095340", "267260", "078600",
+            "041510", "100120", "067310", "336260", "334970"
         ]
         
         # Ha Seung-hoon Screening Criteria (Adjusted for testing)
@@ -403,9 +403,9 @@ class HaSeungHoonScreener:
         
         # Screen all stocks
         screened_stocks = []
-        total_stocks = len(self.kospi_top_50)
+        total_stocks = len(self.day_trading_universe)
         
-        for i, stock_code in enumerate(self.kospi_top_50):
+        for i, stock_code in enumerate(self.day_trading_universe):
             try:
                 logger.info(f"📊 Screening {stock_code} ({i+1}/{total_stocks})")
                 
@@ -530,7 +530,7 @@ class HaSeungHoonScreener:
         
         surge_alerts = []
         
-        for stock_code in self.kospi_top_50:
+        for stock_code in self.day_trading_universe:
             try:
                 stock_data = await self.get_stock_data(stock_code)
                 if not stock_data:

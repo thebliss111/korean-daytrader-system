@@ -1,0 +1,30 @@
+
+🇰🇷 KOREAN DAY TRADING SYSTEM - DAILY REPORT
+===============================================
+Date: 2025-08-14
+Report Generated: 2025-08-14 10:26:09 KST
+
+📊 PERFORMANCE SUMMARY
+===============================================
+Total Return: -0.01%
+Cash Ratio: 94.8%
+Active Positions: 3
+Average Position Size: ₩174,810
+
+📈 TRADING ACTIVITY
+===============================================
+Total Trades: 3
+Surge Alerts: 2
+
+🎯 RISK METRICS
+===============================================
+Position Count: 3
+Cash Management: Conservative
+
+📋 SYSTEM STATUS
+===============================================
+Paper Trading: ✅ Active
+Surge Detection: ✅ Active
+
+===============================================
+Next Review: 2025-08-15

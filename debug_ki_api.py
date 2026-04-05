@@ -146,7 +146,7 @@ def test_paper_trading_setup():
     print("Environment variables:")
     print(f"  KI_APP_KEY: {os.getenv('KI_APP_KEY')[:10]}..." if os.getenv('KI_APP_KEY') else "  KI_APP_KEY: Not set")
     print(f"  KI_APP_SECRET: {os.getenv('KI_APP_SECRET')[:10]}..." if os.getenv('KI_APP_SECRET') else "  KI_APP_SECRET: Not set")
-    print(f"  Account: 50144967-01")
+    print(f"  Account: {os.getenv('KI_ACCOUNT_NO', 'Not set')}")
     
     # Check if this is properly configured for paper trading
     app_key = os.getenv('KI_APP_KEY')
