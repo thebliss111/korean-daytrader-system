@@ -72,19 +72,19 @@ class DayTradingSettings(BaseSettings):
     # Volume Surge Detection (Intraday adapted)
     INTRADAY_VOLUME_THRESHOLDS: Dict = {
         "morning_breakout": {  # 9:00-10:00 AM
-            "large_cap": 500,   # 500% vs 5-min average
-            "mid_cap": 800,     # 800% vs 5-min average
-            "small_cap": 1200   # 1200% vs 5-min average
+            "large_cap": 300,   # 300% vs 5-min average (lowered from 500%)
+            "mid_cap": 400,     # 400% vs 5-min average (lowered from 800%)
+            "small_cap": 600    # 600% vs 5-min average (lowered from 1200%)
         },
         "midday_scalping": {   # 10:00-14:00 PM
-            "large_cap": 300,   # 300% vs 5-min average
-            "mid_cap": 500,     # 500% vs 5-min average
-            "small_cap": 800    # 800% vs 5-min average
+            "large_cap": 150,   # 150% vs 5-min average (lowered from 300%)
+            "mid_cap": 250,     # 250% vs 5-min average (lowered from 500%)
+            "small_cap": 400    # 400% vs 5-min average (lowered from 800%)
         },
         "closing_momentum": {  # 14:00-15:20 PM
-            "large_cap": 400,   # 400% vs 5-min average
-            "mid_cap": 600,     # 600% vs 5-min average
-            "small_cap": 1000   # 1000% vs 5-min average
+            "large_cap": 200,   # 200% vs 5-min average (lowered from 400%)
+            "mid_cap": 300,     # 300% vs 5-min average (lowered from 600%)
+            "small_cap": 500    # 500% vs 5-min average (lowered from 1000%)
         }
     }
     

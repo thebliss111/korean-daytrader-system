@@ -68,9 +68,9 @@ class IntradaySignal:
         """Check if signal is valid for trading"""
         return (
             self.strength >= 0.6 and
-            self.confidence >= 0.7 and
-            self.pattern_confirmation and
-            self.risk_reward_ratio >= 1.5
+            self.confidence >= 0.5 and
+            (self.pattern_confirmation or self.confidence >= 0.65) and
+            self.risk_reward_ratio >= 1.2
         )
 
 class HaSeungHoonIntraday:
@@ -578,8 +578,8 @@ class HaSeungHoonIntraday:
             MarketRegime.STRONG_BULL: 1.2,
             MarketRegime.WEAK_BULL: 1.0,
             MarketRegime.NEUTRAL: 0.8,
-            MarketRegime.WEAK_BEAR: 0.6,
-            MarketRegime.STRONG_BEAR: 0.4
+            MarketRegime.WEAK_BEAR: 0.7,
+            MarketRegime.STRONG_BEAR: 0.6
         }
         return multipliers.get(self.current_regime, 0.8)
     
